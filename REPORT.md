@@ -18,15 +18,27 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 | Speed gained | Move this mod | From | To | Squad | Old mod to hand back |
 |---|---|---|---|---|---|
 | +7 | 5-dot gold Health Diamond (+19 speed) | Wampa | The Armorer | ⭐ SEE | 5-dot gold Health Diamond (+12 speed) |
-| +6 | 6-dot gray Offense Circle (+17 speed) | Darth Vader | Jedi Knight Luke Skywalker | ⭐ JML | 6-dot green Offense Circle (+11 speed) |
 | +6 | 5-dot purple Speed Square (+19 speed) | Rey (Jedi Training) | Hermit Yoda | ⭐ JML | 6-dot gray Speed Square (+13 speed) |
-| +5 | 6-dot green Speed Diamond (+19 speed) | Grand Admiral Thrawn | General Hux | ⭐ First Order | 6-dot gray Speed Diamond (+14 speed) |
 | +32 | 6-dot gray Crit Damage Arrow (speed arrow) | Bo-Katan Kryze | Second Sister | Inquisition | none, use a spare |
 | +26 | 5-dot blue Health Arrow (speed arrow) | 50R-T | Jolee Bindo | Jedi | 5-dot gold Health Arrow (+4 speed) |
-| +21 | 6-dot gray Potency Diamond (+21 speed) | Darth Vader | Ewok Elder | Ewoks | none, use a spare |
-| +20 | 6-dot green Potency Triangle (+20 speed) | Darth Vader | The Mandalorian | Bounty Hunters | none, use a spare |
-| +16 | 6-dot gray Speed Circle (+16 speed) | Grand Moff Tarkin | Dark Trooper | Imp Troopers | none, use a spare |
+| +16 | 5-dot blue Defense Triangle (+16 speed) | Kelleran Beq | The Mandalorian | Bounty Hunters | none, use a spare |
 | +15 | 5-dot blue Health Arrow (speed arrow) | Amilyn Holdo | Darth Traya | Sith | 5-dot gold Health Arrow (+15 speed) |
+| +15 | 5-dot purple Speed Cross (+15 speed) | Rey (Jedi Training) | Fifth Brother | Inquisition | none, use a spare |
+| +15 | 5-dot gold Crit Chance Circle (+15 speed) | Crosshair (Scarred) | Dark Trooper | Imp Troopers | none, use a spare |
+| +15 | 5-dot gold Speed Diamond (+15 speed) | First Order Officer | Ewok Elder | Ewoks | none, use a spare |
+| +11 | 5-dot gold Crit Chance Cross (+15 speed) | IG-88 | ARC Trooper | 501st | 5-dot green Crit Chance Cross (+4 speed) |
+
+## Bigger upgrades for top squads
+
+These gain 10+ speed but come from your other squads, so that team gets slower. Straight swaps, same set. Your call.
+
+| Speed gained | Move this mod | From | To | Old mod to hand back |
+|---|---|---|---|---|
+| +14 | 6-dot blue Offense Diamond (+27 speed) | General Skywalker | Jedi Knight Luke Skywalker | 6-dot blue Offense Diamond (+13 speed) |
+| +14 | 6-dot green Defense Circle (+25 speed) | Mace Windu | General Kenobi | 5-dot gold Defense Circle (+11 speed) |
+| +12 | 6-dot blue Health Triangle (+21 speed) | Mace Windu | Hermit Yoda | 5-dot gold Health Triangle (+9 speed) |
+| +10 | 6-dot green Potency Cross (+22 speed) | Commander Luke Skywalker | R2-D2 | 6-dot green Potency Cross (+12 speed) |
+| +10 | 6-dot gold Speed Circle (+25 speed) | Emperor Palpatine | General Hux | 6-dot gray Speed Circle (+15 speed) |
 
 ## Quick fixes
 
@@ -42,30 +54,40 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 
 ## Wrong main stats
 
-179 mods in your squads have a main stat top players rarely use. Swaps keep the same set and about the same speed or better. Treat this as a guide: your own builds can differ. Source: swgoh.gg, most common main stats among the top 1,000 Kyber players, checked December 28, 2026.
+189 mods in your squads have a main stat top players rarely use. Swaps keep the same set and the same speed or better. Treat this as a guide: your own builds can differ. Source: swgoh.gg, most common main stats among the top 1,000 Kyber players, checked December 28, 2026.
 
 | Character | Squad | Slot | You have | Top players use | Possible swap |
 |---|---|---|---|---|---|
-| Sith Trooper | ⭐ First Order | Triangle | Protection | Critical Damage | 5-dot gold Tenacity Triangle (+14 speed) from Rey (Scavenger) |
-| Padmé Amidala | ⭐ GMOBK | Circle | Protection | Health | 5-dot gold Health Circle (+14 speed) from Wampa |
-| General Kenobi | ⭐ GMOBK | Cross | Potency | Health | 5-dot gold Defense Cross (+14 speed) from Royal Guard |
-| Commander Ahsoka Tano | ⭐ GMOBK | Triangle | Protection | Critical Damage | 6-dot gray Speed Triangle (+15 speed) from Scout Trooper |
-| Commander Ahsoka Tano | ⭐ GMOBK | Cross | Tenacity | Offense or Health | 6-dot gray Speed Cross (+17 speed) from Darth Sidious |
 | R2-D2 | ⭐ Leia | Circle | Protection | Health | 5-dot gold Potency Circle (+14 speed) from Rey (Jedi Training) |
-| R2-D2 | ⭐ Leia | Cross | Tenacity | Health | 5-dot gold Potency Cross (+14 speed) from Grand Moff Tarkin |
 | Baze Malbus | ⭐ Leia | Triangle | Critical Damage | Protection or Health | 5-dot blue Health Triangle (+11 speed) from Paz Vizsla |
 | Baze Malbus | ⭐ Leia | Cross | Tenacity | Protection | 5-dot gold Health Cross (+10 speed) from Disguised Clone Trooper |
 | Obi-Wan Kenobi (Old Ben) | ⭐ Leia | Triangle | Critical Chance | Protection | 5-dot gold Potency Triangle (+15 speed) from Count Dooku |
-| Bastila Shan | ⭐ JML | Cross | Protection | Potency | 6-dot gray Speed Cross (+13 speed) from Count Dooku |
 | Hermit Yoda | ⭐ JML | Triangle | Health | Protection or Defense | 5-dot gold Health Triangle (+9 speed) from L3-37 |
-| The Armorer | ⭐ SEE | Cross | Health | Protection | 5-dot purple Speed Cross (+15 speed) from Rey (Jedi Training) |
 | First Order Stormtrooper | ⭐ First Order | Cross | Offense | Protection | no close match equipped, check your spares |
 | Kylo Ren (Unmasked) | ⭐ First Order | Triangle | Critical Damage | Health | no close match equipped, check your spares |
+| Sith Trooper | ⭐ First Order | Triangle | Protection | Critical Damage | no close match equipped, check your spares |
 | Sith Trooper | ⭐ First Order | Circle | Health | Protection | no close match equipped, check your spares |
 | Sith Trooper | ⭐ First Order | Cross | Potency | Offense | no close match equipped, check your spares |
 | General Hux | ⭐ First Order | Triangle | Critical Damage | Protection | no close match equipped, check your spares |
 | General Hux | ⭐ First Order | Cross | Potency | Tenacity | no close match equipped, check your spares |
 | Jedi Master Kenobi | ⭐ GMOBK | Triangle | Health | Critical Damage | no close match equipped, check your spares |
+| Padmé Amidala | ⭐ GMOBK | Triangle | Critical Chance | Health | no close match equipped, check your spares |
+| Padmé Amidala | ⭐ GMOBK | Circle | Protection | Health | no close match equipped, check your spares |
+| General Kenobi | ⭐ GMOBK | Cross | Potency | Health | no close match equipped, check your spares |
+| Commander Ahsoka Tano | ⭐ GMOBK | Triangle | Protection | Critical Damage | no close match equipped, check your spares |
+| Commander Ahsoka Tano | ⭐ GMOBK | Circle | Protection | Health | no close match equipped, check your spares |
+| Commander Ahsoka Tano | ⭐ GMOBK | Cross | Tenacity | Offense or Health | no close match equipped, check your spares |
+| Ahsoka Tano (Snips) | ⭐ GMOBK | Triangle | Health | Critical Damage | no close match equipped, check your spares |
+| Ahsoka Tano (Snips) | ⭐ GMOBK | Cross | Health | Offense | no close match equipped, check your spares |
+| Captain Drogan | ⭐ Leia | Triangle | Health | Critical Damage | no close match equipped, check your spares |
+| Captain Drogan | ⭐ Leia | Cross | Defense | Offense | no close match equipped, check your spares |
+| R2-D2 | ⭐ Leia | Triangle | Critical Damage | Health | no close match equipped, check your spares |
+| R2-D2 | ⭐ Leia | Cross | Tenacity | Health | no close match equipped, check your spares |
+| Jedi Master Luke Skywalker | ⭐ JML | Triangle | Critical Chance | Protection | no close match equipped, check your spares |
+| Jedi Master Luke Skywalker | ⭐ JML | Circle | Health | Protection | no close match equipped, check your spares |
+| Jedi Knight Revan | ⭐ JML | Triangle | Defense | Health | no close match equipped, check your spares |
+| Jedi Knight Revan | ⭐ JML | Circle | Protection | Health | no close match equipped, check your spares |
+| Jedi Knight Revan | ⭐ JML | Cross | Defense | Health | no close match equipped, check your spares |
 
 ...and 159 more, shown as you fix these.
 
@@ -80,9 +102,9 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 | 19 | Geonosian Spy | Geo | 5-dot gold Crit Damage Diamond (+19 speed) | Slice to 6 dots |
 | 18 | Poggle the Lesser | Geo | 5-dot gold Health Triangle (+18 speed) | Slice to 6 dots |
 | 18 | Qui-Gon Jinn | Jedi | 5-dot gold Health Diamond (+18 speed) | Slice to 6 dots |
+| 18 | Royal Guard | Empire | 5-dot gold Defense Diamond (+18 speed) | Slice to 6 dots |
 | 16 | CT-21-0408 "Echo" | 501st | 5-dot gold Offense Triangle (+16 speed) | Slice to 6 dots |
 | 16 | Qui-Gon Jinn | Jedi | 5-dot gold Health Square (+16 speed) | Slice to 6 dots |
-| 15 | B1 Battle Droid | Grievous | 5-dot gold Potency Diamond (+15 speed) | Slice to 6 dots |
 
 ## Squad speed
 
@@ -94,7 +116,7 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | ⭐ GMOBK | 119 | Ahsoka Tano (Snips) (+104) |
 | ⭐ Leia | 110 | Captain Drogan (+113) |
 | ⭐ JML | 114 | Hermit Yoda (+102) |
-| ⭐ SEE | 116 | Wat Tambor (+110) |
+| ⭐ SEE | 112 | Darth Sidious (+100) |
 | Sith Empire | 110 | Sith Marauder (+86) |
 | Grievous | 66 | B2 Super Battle Droid (+57) |
 | 501st | 99 | ARC Trooper (+52) |
@@ -112,6 +134,7 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Ewoks | 79 | Logray (+63) |
 | Phasma | 84 | First Order TIE Pilot (+74) |
 | Jedi | 113 | Jolee Bindo (+81) |
+| Empire | 106 | Royal Guard (+98) |
 
 ## Mods with no speed
 
