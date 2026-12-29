@@ -6,7 +6,7 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 577 | first check |
+| 10+ | 578 | first check |
 | 15+ | 232 | first check |
 | 20+ | 74 | first check |
 | 25+ | 17 | first check |
@@ -19,14 +19,14 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 |---|---|---|---|---|---|
 | +7 | 5-dot gold Health Diamond (+19 speed) | Wampa | The Armorer | ⭐ SEE | 5-dot gold Health Diamond (+12 speed) |
 | +6 | 5-dot purple Speed Square (+19 speed) | Rey (Jedi Training) | Hermit Yoda | ⭐ JML | 6-dot gray Speed Square (+13 speed) |
-| +32 | 6-dot gray Crit Damage Arrow (speed arrow) | Bo-Katan Kryze | Second Sister | Inquisition | none, use a spare |
 | +15 | 5-dot purple Speed Cross (+15 speed) | Rey (Jedi Training) | Fifth Brother | Inquisition | none, use a spare |
-| +15 | 5-dot gold Crit Chance Circle (+15 speed) | Crosshair (Scarred) | Dark Trooper | Imp Troopers | none, use a spare |
-| +15 | 5-dot gold Speed Diamond (+15 speed) | First Order Officer | Ewok Elder | Ewoks | none, use a spare |
+| +12 | 5-dot gold Speed Diamond (+15 speed) | First Order Officer | Seventh Sister | Inquisition | 5-dot blue Speed Diamond (+3 speed) |
 | +12 | 5-dot blue Defense Triangle (+16 speed) | Kelleran Beq | First Order SF TIE Pilot | Phasma | 5-dot blue Crit Chance Triangle (+4 speed) |
+| +11 | 5-dot gold Crit Chance Circle (+15 speed) | Crosshair (Scarred) | ARC Trooper | 501st | 5-dot blue Crit Chance Circle (+4 speed) |
 | +11 | 5-dot gold Health Triangle (+16 speed) | Bo-Katan Kryze | Dark Trooper | Imp Troopers | 5-dot gray Health Triangle (+5 speed) |
 | +10 | 5-dot gold Potency Triangle (+15 speed) | Count Dooku | B2 Super Battle Droid | Grievous | 5-dot blue Potency Triangle (+5 speed) |
 | +10 | 5-dot gold Crit Damage Diamond (+15 speed) | Princess Leia | Sabine Wren | Phoenix | 5-dot blue Crit Damage Diamond (+5 speed) |
+| +7 | 5-dot gold Defense Diamond (+15 speed) | Stormtrooper | Fifth Brother | Inquisition | 5-dot gold Potency Diamond (+8 speed) |
 
 ## Bigger upgrades for top squads
 
@@ -44,10 +44,7 @@ These gain 10+ speed but come from your other squads, so that team gets slower. 
 
 | Character | Squad | Problem |
 |---|---|---|
-| Dark Trooper | Imp Troopers | Empty: Circle |
 | Fifth Brother | Inquisition | Empty: Cross |
-| Second Sister | Inquisition | Empty: Arrow |
-| Ewok Elder | Ewoks | Empty: Diamond |
 | First Order Executioner | Phasma | Set bonus incomplete: 3 Health, 3 Crit Chance |
 | First Order SF TIE Pilot | Phasma | Set bonus incomplete: 3 Crit Damage, 3 Crit Chance |
 
@@ -122,15 +119,15 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Sith | 75 | Savage Opress (+56) |
 | Starkiller | 111 | Visas Marr (+90) |
 | Commander Luke | 117 | Han Solo (+75) |
-| Imp Troopers | 67 | Dark Trooper (+40) |
+| Imp Troopers | 69 | Dark Trooper (+49) |
 | Dark Mandos | 82 | Gar Saxon (+61) |
 | Gungans | 79 | Gungan Phalanx (+68) |
-| Inquisition | 67 | Second Sister (+34) |
+| Inquisition | 73 | Eighth Brother (+63) |
 | Phoenix | 86 | Sabine Wren (+58) |
 | Geo | 97 | Geonosian Soldier (+79) |
 | Bounty Hunters | 93 | Boushh (Leia Organa) (+66) |
 | Nightsister | 82 | Merrin (+74) |
-| Ewoks | 79 | Logray (+63) |
+| Ewoks | 81 | Logray (+63) |
 | Phasma | 84 | First Order TIE Pilot (+74) |
 | Jedi | 118 | Jolee Bindo (+107) |
 | Empire | 106 | Royal Guard (+98) |
@@ -145,25 +142,16 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Empty slots, by set to look for
 
-111 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
+108 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
 
-### Arrow (33)
+### Arrow (32)
 
 - **Speed** (11): Director Krennic (speed) ✓; Admiral Ackbar (speed) ✓; Coruscant Underworld Police (speed) ✓; Admiral Raddus (speed) ✓; R5-D4 (speed) ✓; Tech (speed) ✓; Echo (speed) ✓; Resistance Pilot (speed) ✓; URoRRuR'R'R (speed) ✓; Batcher (speed) ✓; Disguised Clone Trooper (speed) ✓
 - **Crit Damage** (10): IG-88 (speed) ✓; Dengar (speed) ✓; Death Trooper (speed) ✓; Snowtrooper (speed) ✓; Kit Fisto (speed) ✓; Hoth Rebel Scout (speed) ✓; Hunter (speed) ✓; IG-86 Sentinel Droid (speed) ✓; Omega (speed) ✓; Death Trooper (Peridea) (speed)
-- **Health** (6): Fennec Shand (speed or offense); Ugnaught (speed); Ahsoka Tano (Fulcrum) (offense or speed); Gamorrean Guard (speed); Pao (speed) ✓; Zorii Bliss (speed)
-- **Crit Chance** (3): Second Sister (speed) ✓; Qi'ra (speed) ✓; Young Lando Calrissian (speed) ✓
+- **Health** (6): Fennec Shand (speed or offense); Ugnaught (speed); Ahsoka Tano (Fulcrum) (offense or speed); Gamorrean Guard (speed); Rose Tico (speed); Zorii Bliss (speed)
+- **Crit Chance** (2): Qi'ra (speed) ✓; Young Lando Calrissian (speed) ✓
 - **Potency** (2): Bistan (speed) ✓; Hunter (Mercenary) (speed) ✓
 - **Offense** (1): Crosshair (Scarred) (accuracy)
-
-### Diamond (20)
-
-- **Health** (9): Master Qui-Gon; Paz Vizsla ✓; Jawa; Grogu & Anzellans ✓; Colonel Ward ✓; Snowtrooper Commander ✓; Zeb Orrelios (New Republic Pilot) ✓; Cere Junda ✓; RC-1262 "Scorch" ✓
-- **Crit Chance** (5): Dengar ✓; Captain Carson Teva ✓; Hunter ✓; Marrok; Batcher ✓
-- **Crit Damage** (2): Rebel Officer Leia Organa ✓; IG-88 ✓
-- **Speed** (2): Ewok Elder ✓; R5-D4 ✓
-- **Offense** (1): Padawan Sabine Wren ✓
-- **Potency** (1): Night Trooper
 
 ### Cross (20)
 
@@ -174,6 +162,15 @@ Replace these when you can. Some tanks and special builds are fine without speed
 - **Crit Chance** (1): Resistance Trooper (potency or offense)
 - **Potency** (1): Nightsister Spirit (offense) ✓
 
+### Diamond (19)
+
+- **Health** (9): Master Qui-Gon; Paz Vizsla ✓; Jawa; Grogu & Anzellans ✓; Colonel Ward ✓; Snowtrooper Commander ✓; Zeb Orrelios (New Republic Pilot) ✓; Cere Junda ✓; RC-1262 "Scorch" ✓
+- **Crit Chance** (5): Dengar ✓; Captain Carson Teva ✓; Hunter ✓; Marrok; Batcher ✓
+- **Crit Damage** (2): Rebel Officer Leia Organa ✓; IG-88 ✓
+- **Offense** (1): Padawan Sabine Wren ✓
+- **Speed** (1): R5-D4 ✓
+- **Potency** (1): Night Trooper
+
 ### Triangle (17)
 
 - **Health** (5): Cara Dune (protection) ✓; Paploo (protection); Jedi Knight Guardian (health or defense) ✓; Shoretrooper (protection) ✓; Wrecker (Mercenary) (protection) ✓
@@ -183,12 +180,11 @@ Replace these when you can. Some tanks and special builds are fine without speed
 - **Crit Damage** (1): Rebel Officer Leia Organa (critical damage) ✓
 - **Crit Chance** (1): Young Han Solo (critical damage) ✓
 
-### Circle (11)
+### Circle (10)
 
 - **Speed** (5): Captain Han Solo (health or protection) ✓; Grogu & Anzellans (health); Colonel Ward (protection); Snowtrooper Commander (protection); Pao (protection)
 - **Defense** (2): Zeb Orrelios (New Republic Pilot) (protection) ✓; RC-1262 "Scorch" (protection) ✓
 - **Crit Damage** (1): IG-88 (protection) ✓
-- **Health** (1): Dark Trooper (protection) ✓
 - **Crit Chance** (1): Captain Carson Teva (health) ✓
 - **Offense** (1): Nightsister Initiate (protection) ✓
 
@@ -201,7 +197,7 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Holding characters wearing the wrong sets
 
-26 characters have six mods, but two or fewer match the sets top players use. Worth fixing only when you use them.
+25 characters have six mods, but two or fewer match the sets top players use. Worth fixing only when you use them.
 
 - Rey (Jedi Training): wants 6 Health
 - Juhani: wants 6 Health
