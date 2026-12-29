@@ -17,7 +17,7 @@ SETS = {1: "Health", 2: "Offense", 3: "Defense", 4: "Speed", 5: "Crit Chance",
         6: "Crit Damage", 7: "Potency", 8: "Tenacity"}
 SET_SIZE = {1: 2, 2: 4, 3: 2, 4: 4, 5: 2, 6: 4, 7: 2, 8: 2}
 SLOTS = {1: "Square", 2: "Arrow", 3: "Diamond", 4: "Triangle", 5: "Circle", 6: "Cross"}
-COLORS = {1: "gray", 2: "green", 3: "blue", 4: "purple", 5: "gold"}
+COLORS = {1: "E", 2: "D", 3: "C", 4: "B", 5: "A"}   # tier letters, as shown in the game
 STAT_NAMES = {5: "Speed", 16: "Critical Damage", 17: "Potency", 18: "Tenacity", 48: "Offense", 49: "Defense",
               52: "Accuracy", 53: "Critical Chance", 54: "Critical Avoidance", 55: "Health", 56: "Protection"}
 SPEED = 5             # the game's id for the speed stat
@@ -354,7 +354,7 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
                 if m["tier"] == 5 and m["speed"] >= settings["fast_mod_speed"]:
                     upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice to 6 dots"))
                 elif m["tier"] < 5 and m["speed"] >= settings["decent_mod_speed"]:
-                    upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice up a color"))
+                    upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice up a tier"))
             if m["total_speed"] == 0 and m["dots"] < 6 and c["id"] not in slow:
                 weak.append((c["name"], squad_of[c["id"]], describe(m)))
     fixes.sort(key=lambda f: 0 if f[2].startswith("Empty") else 1)      # empty slots first
