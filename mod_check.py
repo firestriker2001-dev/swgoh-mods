@@ -18,6 +18,8 @@ SETS = {1: "Health", 2: "Offense", 3: "Defense", 4: "Speed", 5: "Crit Chance",
 SET_SIZE = {1: 2, 2: 4, 3: 2, 4: 4, 5: 2, 6: 4, 7: 2, 8: 2}
 SLOTS = {1: "Square", 2: "Arrow", 3: "Diamond", 4: "Triangle", 5: "Circle", 6: "Cross"}
 COLORS = {1: "gray", 2: "green", 3: "blue", 4: "purple", 5: "gold"}
+STAT_NAMES = {5: "Speed", 16: "Critical Damage", 17: "Potency", 18: "Tenacity", 48: "Offense", 49: "Defense",
+              52: "Accuracy", 53: "Critical Chance", 54: "Critical Avoidance", 55: "Health", 56: "Protection"}
 SPEED = 5             # the game's id for the speed stat
 UNITS_ONLY = "137438953472"   # Comlink's code for "send just the unit list"
 
@@ -121,7 +123,45 @@ def spare_in_set(mods, mod):
     return count % SET_SIZE.get(mod["set"], 2) != 0
 
 
-def find_moves(roster, priority, locked, settings):
+def read_main_stats(data, roster):
+    """Return {(character id, slot number): [good main stats]} from main_stats.json."""
+    ids = {c["name"].lower(): c["id"] for c in roster}
+    slot_numbers = {name: number for number, name in SLOTS.items()}
+    return {(ids[name.lower()], slot_numbers[slot]): stats
+            for name, slots in data.get("characters", {}).items() if name.lower() in ids
+            for slot, stats in slots.items()}
+
+
+def find_wrong_stats(roster, main_list, priority, squad_of, locked, good_stats, moves):
+    """List squad mods whose main stat top players rarely use, with a swap when one is available.
+
+    Speed arrows are never listed: they're a safe choice while you look for a better arrow.
+    """
+    used_mods = {move["mod"]["id"] for move in moves}
+    already_fixed = {(move["to_id"], move["mod"]["slot"]) for move in moves}
+    spares = [(c["name"], m) for c in roster if c["id"] not in priority and c["id"] not in locked
+              for m in c["mods"].values() if m["dots"] >= 5 and m["id"] not in used_mods]
+    taken, rows = set(), []
+    for c in main_list:
+        for slot, mod in sorted(c["mods"].items()):
+            good = good_stats.get((c["id"], slot))
+            have = STAT_NAMES.get(mod["primary"], "?")
+            if not good or have in good or mod["primary"] == SPEED or (c["id"], slot) in already_fixed:
+                continue
+            fits = [(m["total_speed"], name, m) for name, m in spares
+                    if m["slot"] == slot and m["set"] == mod["set"] and m["id"] not in taken
+                    and STAT_NAMES.get(m["primary"]) in good and m["total_speed"] >= mod["total_speed"] - 3]
+            swap = "no close match equipped, check your spares"
+            if fits:
+                _, name, best = max(fits, key=lambda f: (f[0], f[1]))
+                taken.add(best["id"])
+                swap = f"{describe(best)} from {name}"
+            rows.append((c["name"], ("⭐ " if priority[c["id"]] == 1 else "") + squad_of[c["id"]],
+                         SLOTS[slot], have, " or ".join(good), swap, bool(fits)))
+    return sorted(rows, key=lambda r: (not r[1].startswith("⭐"), not r[6]))
+
+
+def find_moves(roster, priority, locked, settings, good_stats):
     """Pair fast mods on characters outside your squads with slower slots inside them.
 
     `priority` is {character id: 1 or 2}. Up to half the list goes to top squads, which
@@ -140,8 +180,12 @@ def find_moves(roster, priority, locked, settings):
                     continue
                 old = taker["mods"].get(mod["slot"])
                 gain = mod["total_speed"] - (old["total_speed"] if old else 0)
-                same_primary = old is None or old["primary"] == mod["primary"] or mod["primary"] == SPEED
-                if gain >= settings["minimum_speed_gain"] and same_primary:
+                good = good_stats.get((taker["id"], mod["slot"]))
+                if good:        # never suggest a main stat top players avoid
+                    right_stat = STAT_NAMES.get(mod["primary"]) in good
+                else:
+                    right_stat = old is None or old["primary"] == mod["primary"] or mod["primary"] == SPEED
+                if gain >= settings["minimum_speed_gain"] and right_stat:
                     options.append((gain, taker["relic"], giver, taker, mod, old))
     options.sort(key=lambda o: (-o[0], -o[1], o[2]["name"], o[3]["name"]))
 
@@ -184,7 +228,7 @@ def table(headers, rows):
             *["| " + " | ".join(map(clean, row)) + " |" for row in rows], ""]
 
 
-def build_report(player, roster, squads, missing, locked, slow, settings, previous, counts):
+def build_report(player, roster, squads, missing, locked, slow, settings, previous, counts, stats_data):
     by_id = {c["id"]: c for c in roster}
     priority, squad_of = {}, {}
     for squad in squads:
@@ -192,7 +236,9 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
             priority.setdefault(unit_id, squad["priority"])
             squad_of.setdefault(unit_id, squad["name"])
     main_list = [by_id[i] for i in priority]        # top squads come first
-    moves = find_moves(roster, priority, locked | slow, settings)
+    good_stats = read_main_stats(stats_data, roster)
+    moves = find_moves(roster, priority, locked | slow, settings, good_stats)
+    wrong = find_wrong_stats(roster, main_list, priority, squad_of, locked, good_stats, moves)
     fixes, upgrades, weak = [], [], []
     for c in main_list:
         empty = [SLOTS[s] for s in SLOTS if s not in c["mods"]]
@@ -240,6 +286,15 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
                      ("⭐ " if m["level"] == 1 else "") + squad_of[m["to_id"]],
                      describe(m["old"]) if m["old"] else "none, use a spare") for m in moves])
     lines += ["## Quick fixes", ""] + table(["Character", "Squad", "Problem"], fixes[:20])
+    if stats_data:
+        lines += ["## Wrong main stats", "",
+                  f"{len(wrong)} mods in your squads have a main stat top players rarely use. Swaps keep the same set and "
+                  "about the same speed or better. Treat this as a guide: your own builds can differ. "
+                  f"Source: {stats_data['source']}, checked {stats_data['checked']}.", ""]
+        lines += table(["Character", "Squad", "Slot", "You have", "Top players use", "Possible swap"],
+                       [row[:6] for row in wrong[:20]])
+        if len(wrong) > 20:
+            lines += [f"...and {len(wrong) - 20} more, shown as you fix these.", ""]
     lines += ["## Best mods to upgrade", ""] + table(["Speed", "On", "Squad", "Mod", "Do this"], upgrades[:10])
     lines += ["## Squad speed", "", "Speed added by mods. Characters marked slow on purpose aren't listed as the slowest.", ""]
     lines += table(["Squad", "Average", "Slowest member"], speeds)
@@ -301,7 +356,8 @@ def main():
     today = f"{datetime.now(timezone.utc):%Y-%m-%d}"
     history = [entry for entry in history if entry["date"] != today]    # a re-run replaces today's entry
     previous = history[-1]["counts"] if history else {}
-    report = build_report(player, roster, squads, missing + missing_locked + missing_slow, locked, slow, settings, previous, counts)
+    report = build_report(player, roster, squads, missing + missing_locked + missing_slow, locked, slow, settings, previous, counts,
+                          load("main_stats.json", {}))
 
     history.append({"date": today, "counts": counts})
     with open("REPORT.md", "w", encoding="utf-8") as file:
