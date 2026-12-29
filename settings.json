@@ -5,7 +5,7 @@
     "GMOBK": ["Jedi Master Kenobi", "Padmé Amidala", "General Kenobi", "Commander Ahsoka Tano", "Ahsoka Tano (Snips)"],
     "Leia": ["Leia Organa", "Captain Drogan", "R2-D2", "Baze Malbus", "Obi-Wan Kenobi (Old Ben)"],
     "JML": ["Jedi Master Luke Skywalker", "Jedi Knight Revan", "Bastila Shan", "Jedi Knight Luke Skywalker", "Hermit Yoda"],
-    "SEE": ["Sith Eternal Emperor", "The Armorer", "Wat Tambor"]
+    "SEE": ["Sith Eternal Emperor", "The Armorer", "Wat Tambor", "Darth Sidious"]
   },
   "other_squads": {
     "Sith Empire": ["Darth Revan", "Bastila Shan (Fallen)", "HK-47", "Darth Malak", "Sith Marauder"],
@@ -24,12 +24,14 @@
     "Nightsister": ["Mother Talzin", "Merrin", "Asajj Ventress", "Old Daka", "Nightsister Zombie"],
     "Ewoks": ["Chief Chirpa", "Princess Kneesaa", "Ewok Elder", "Teebo", "Logray"],
     "Phasma": ["Captain Phasma", "First Order TIE Pilot", "Kylo Ren", "First Order Executioner", "First Order SF TIE Pilot"],
-    "Jedi": ["Qui-Gon Jinn", "Grand Master Yoda", "Jedi Knight Anakin", "Jolee Bindo", "Shaak Ti"]
+    "Jedi": ["Qui-Gon Jinn", "Grand Master Yoda", "Jedi Knight Anakin", "Jolee Bindo", "Shaak Ti"],
+    "Empire": ["Darth Vader", "Grand Admiral Thrawn", "Grand Moff Tarkin", "Royal Guard", "Scout Trooper"]
   },
   "never_touch": [],
   "slow_on_purpose": ["Droideka", "Kylo Ren (Unmasked)", "Baze Malbus"],
   "fast_mod_speed": 15,
   "decent_mod_speed": 10,
   "minimum_speed_gain": 5,
+  "borrow_speed_gain": 10,
   "moves_per_week": 10
 }

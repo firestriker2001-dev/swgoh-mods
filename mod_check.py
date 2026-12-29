@@ -150,7 +150,7 @@ def find_wrong_stats(roster, main_list, priority, squad_of, locked, good_stats, 
                 continue
             fits = [(m["total_speed"], name, m) for name, m in spares
                     if m["slot"] == slot and m["set"] == mod["set"] and m["id"] not in taken
-                    and STAT_NAMES.get(m["primary"]) in good and m["total_speed"] >= mod["total_speed"] - 3]
+                    and STAT_NAMES.get(m["primary"]) in good and m["total_speed"] >= mod["total_speed"]]
             swap = "no close match equipped, check your spares"
             if fits:
                 _, name, best = max(fits, key=lambda f: (f[0], f[1]))
@@ -207,6 +207,38 @@ def find_moves(roster, priority, locked, settings, good_stats):
             moves.append({"gain": gain, "from": giver["name"], "to": taker["name"], "to_id": taker["id"],
                           "level": level, "mod": mod, "old": old})
     return sorted(moves, key=lambda m: (m["level"], -m["gain"]))
+
+
+def find_borrows(roster, priority, locked, settings, good_stats, moves, limit=5):
+    """Bigger upgrades for top squads that would come from your other squads."""
+    if not settings.get("borrow_speed_gain"):
+        return []
+    done = {(m["to_id"], m["mod"]["slot"]) for m in moves}
+    options = []
+    for giver in roster:
+        if priority.get(giver["id"]) != 2 or giver["id"] in locked:
+            continue
+        for mod in giver["mods"].values():
+            for taker in roster:
+                old = taker["mods"].get(mod["slot"])
+                if priority.get(taker["id"]) != 1 or taker["id"] in locked or (taker["id"], mod["slot"]) in done or not old:
+                    continue
+                gain = mod["total_speed"] - old["total_speed"]
+                good = good_stats.get((taker["id"], mod["slot"]))
+                if (gain >= settings["borrow_speed_gain"] and mod["set"] == old["set"] and mod["dots"] >= old["dots"]
+                        and (not good or STAT_NAMES.get(mod["primary"]) in good)):
+                    options.append((gain, giver["name"], taker, mod, old))
+    options.sort(key=lambda o: (-o[0], o[1], o[2]["name"]))
+    picks, used, filled = [], set(), set()
+    for gain, giver_name, taker, mod, old in options:
+        if mod["id"] in used or (taker["id"], mod["slot"]) in filled:
+            continue
+        used.add(mod["id"])
+        filled.add((taker["id"], mod["slot"]))
+        picks.append((f"+{gain}", describe(mod), giver_name, taker["name"], describe(old)))
+        if len(picks) == limit:
+            break
+    return picks
 
 
 def describe(mod):
@@ -285,16 +317,22 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
                    [(f"+{m['gain']}", describe(m["mod"]), m["from"], m["to"],
                      ("⭐ " if m["level"] == 1 else "") + squad_of[m["to_id"]],
                      describe(m["old"]) if m["old"] else "none, use a spare") for m in moves])
+    borrows = find_borrows(roster, priority, locked | slow, settings, good_stats, moves)
+    if settings.get("borrow_speed_gain"):
+        lines += ["## Bigger upgrades for top squads", "",
+                  f"These gain {settings['borrow_speed_gain']}+ speed but come from your other squads, so that team gets slower. "
+                  "Straight swaps, same set. Your call.", ""]
+        lines += table(["Speed gained", "Move this mod", "From", "To", "Old mod to hand back"], borrows)
     lines += ["## Quick fixes", ""] + table(["Character", "Squad", "Problem"], fixes[:20])
     if stats_data:
         lines += ["## Wrong main stats", "",
                   f"{len(wrong)} mods in your squads have a main stat top players rarely use. Swaps keep the same set and "
-                  "about the same speed or better. Treat this as a guide: your own builds can differ. "
+                  "the same speed or better. Treat this as a guide: your own builds can differ. "
                   f"Source: {stats_data['source']}, checked {stats_data['checked']}.", ""]
         lines += table(["Character", "Squad", "Slot", "You have", "Top players use", "Possible swap"],
-                       [row[:6] for row in wrong[:20]])
-        if len(wrong) > 20:
-            lines += [f"...and {len(wrong) - 20} more, shown as you fix these.", ""]
+                       [row[:6] for row in wrong[:30]])
+        if len(wrong) > 30:
+            lines += [f"...and {len(wrong) - 30} more, shown as you fix these.", ""]
     lines += ["## Best mods to upgrade", ""] + table(["Speed", "On", "Squad", "Mod", "Do this"], upgrades[:10])
     lines += ["## Squad speed", "", "Speed added by mods. Characters marked slow on purpose aren't listed as the slowest.", ""]
     lines += table(["Squad", "Average", "Slowest member"], speeds)

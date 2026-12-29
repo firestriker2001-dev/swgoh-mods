@@ -2,6 +2,12 @@
   "source": "swgoh.gg, most common main stats among the top 1,000 Kyber players",
   "checked": "December 28, 2026",
   "characters": {
+    "Darth Vader": {"Arrow": ["Speed"], "Triangle": ["Critical Damage"], "Circle": ["Protection"], "Cross": ["Potency"]},
+    "Grand Admiral Thrawn": {"Arrow": ["Speed"], "Triangle": ["Protection"], "Circle": ["Protection"], "Cross": ["Protection"]},
+    "Grand Moff Tarkin": {"Arrow": ["Speed"], "Triangle": ["Offense"], "Circle": ["Protection"], "Cross": ["Potency"]},
+    "Royal Guard": {"Arrow": ["Health"], "Triangle": ["Health"], "Circle": ["Health"], "Cross": ["Health"]},
+    "Scout Trooper": {"Arrow": ["Speed"], "Triangle": ["Critical Damage"], "Circle": ["Protection"], "Cross": ["Potency"]},
+    "Darth Sidious": {"Arrow": ["Speed"], "Triangle": ["Critical Damage", "Health"], "Circle": ["Health"], "Cross": ["Potency"]},
     "Supreme Leader Kylo Ren": {"Arrow": ["Speed"], "Triangle": ["Critical Damage"], "Circle": ["Health"], "Cross": ["Offense"]},
     "First Order Stormtrooper": {"Arrow": ["Speed", "Protection"], "Triangle": ["Protection"], "Circle": ["Protection"], "Cross": ["Protection"]},
     "Kylo Ren (Unmasked)": {"Arrow": ["Health"], "Triangle": ["Health"], "Circle": ["Health"], "Cross": ["Health"]},
