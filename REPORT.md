@@ -146,24 +146,24 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Holding characters with empty slots
 
-129 empty slots on 76 characters. Fill them with gold mods your squads don't need, starting at the top. Listed by relic, then gear.
+103 empty slots on 66 characters. Fill them with gold mods your squads don't need, starting at the top. Listed by relic, then gear.
 
 | Character | Level | Empty slots |
 |---|---|---|
-| Padawan Sabine Wren | Relic 6 | Arrow, Diamond, Cross |
+| Padawan Sabine Wren | Relic 6 | Diamond, Cross |
 | Rebel Officer Leia Organa | Relic 6 | Diamond, Triangle |
 | Captain Han Solo | Relic 5 | Circle |
-| Mon Mothma | Relic 5 | Arrow |
 | Director Krennic | Relic 4 | Arrow |
 | Admiral Ackbar | Relic 3 | Arrow |
-| Biggs Darklighter | Relic 3 | Arrow |
 | Carth Onasi | Relic 1 | Square |
-| Cara Dune | Gear 13 | Arrow, Triangle, Cross |
+| Cara Dune | Gear 13 | Triangle, Cross |
 | Dengar | Gear 13 | Arrow, Diamond |
 | Fennec Shand | Gear 13 | Arrow |
 | Master Qui-Gon | Gear 13 | Diamond |
 | Paz Vizsla | Gear 13 | Diamond, Cross |
 | Saw Gerrera | Gear 13 | Cross |
 | Coruscant Underworld Police | Gear 12 | Arrow |
+| Death Trooper | Gear 12 | Arrow |
+| Jawa | Gear 12 | Diamond |
 
 **Slow on purpose, so never told to add speed:** Baze Malbus; Droideka; Kylo Ren (Unmasked)
