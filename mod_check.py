@@ -184,7 +184,7 @@ def table(headers, rows):
             *["| " + " | ".join(map(clean, row)) + " |" for row in rows], ""]
 
 
-def build_report(player, roster, squads, missing, locked, settings, previous, counts):
+def build_report(player, roster, squads, missing, locked, slow, settings, previous, counts):
     by_id = {c["id"]: c for c in roster}
     priority, squad_of = {}, {}
     for squad in squads:
@@ -192,7 +192,7 @@ def build_report(player, roster, squads, missing, locked, settings, previous, co
             priority.setdefault(unit_id, squad["priority"])
             squad_of.setdefault(unit_id, squad["name"])
     main_list = [by_id[i] for i in priority]        # top squads come first
-    moves = find_moves(roster, priority, locked, settings)
+    moves = find_moves(roster, priority, locked | slow, settings)
     fixes, upgrades, weak = [], [], []
     for c in main_list:
         empty = [SLOTS[s] for s in SLOTS if s not in c["mods"]]
@@ -210,16 +210,17 @@ def build_report(player, roster, squads, missing, locked, settings, previous, co
                     upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice to 6 dots"))
                 elif m["tier"] < 5 and m["speed"] >= settings["decent_mod_speed"]:
                     upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice up a color"))
-            if m["total_speed"] == 0 and m["dots"] < 6:
+            if m["total_speed"] == 0 and m["dots"] < 6 and c["id"] not in slow:
                 weak.append((c["name"], squad_of[c["id"]], describe(m)))
     fixes.sort(key=lambda f: 0 if f[2].startswith("Empty") else 1)      # empty slots first
     top_names = {q["name"] for q in squads if q["priority"] == 1}
     upgrades.sort(key=lambda u: (u[2] not in top_names, -u[0]))         # top squads first
+    slow_names = {by_id[i]["name"] for i in slow}
     speeds = []
     for squad in squads:
         members = [(sum(m["total_speed"] for m in by_id[i]["mods"].values()), by_id[i]["name"]) for i in squad["ids"]]
         if members:
-            slowest = min(members)
+            slowest = min([x for x in members if x[1] not in slow_names] or members)
             speeds.append((("⭐ " if squad["priority"] == 1 else "") + squad["name"],
                            round(sum(x[0] for x in members) / len(members)), f"{slowest[1]} (+{slowest[0]})"))
 
@@ -240,7 +241,7 @@ def build_report(player, roster, squads, missing, locked, settings, previous, co
                      describe(m["old"]) if m["old"] else "none, use a spare") for m in moves])
     lines += ["## Quick fixes", ""] + table(["Character", "Squad", "Problem"], fixes[:20])
     lines += ["## Best mods to upgrade", ""] + table(["Speed", "On", "Squad", "Mod", "Do this"], upgrades[:10])
-    lines += ["## Squad speed", "", "Speed added by mods. The slowest member isn't always a problem: some tanks should be slow.", ""]
+    lines += ["## Squad speed", "", "Speed added by mods. Characters marked slow on purpose aren't listed as the slowest.", ""]
     lines += table(["Squad", "Average", "Slowest member"], speeds)
     lines += ["## Mods with no speed", "",
               "Replace these when you can. Some tanks and special builds are fine without speed.", ""]
@@ -259,6 +260,8 @@ def build_report(player, roster, squads, missing, locked, settings, previous, co
                     for c in holding[:15]])
     if settings["never_touch"]:
         lines += ["**Protected, so never used in a move:** " + "; ".join(settings["never_touch"]), ""]
+    if slow:
+        lines += ["**Slow on purpose, so never told to add speed:** " + "; ".join(sorted(slow_names)), ""]
     return "\n".join(lines)
 
 
@@ -291,13 +294,14 @@ def main():
     if not any(squad["ids"] for squad in squads):
         sys.exit("No squads found. Add at least one to top_squads or other_squads in settings.json.")
     locked, missing_locked = match_names(settings["never_touch"], roster)
+    slow, missing_slow = match_names(settings.get("slow_on_purpose", []), roster)
     speeds = [m["speed"] for c in roster for m in c["mods"].values()]
     counts = {str(n): sum(s >= n for s in speeds) for n in (10, 15, 20, 25)}
     history = load("history.json", [])
     today = f"{datetime.now(timezone.utc):%Y-%m-%d}"
     history = [entry for entry in history if entry["date"] != today]    # a re-run replaces today's entry
     previous = history[-1]["counts"] if history else {}
-    report = build_report(player, roster, squads, missing + missing_locked, locked, settings, previous, counts)
+    report = build_report(player, roster, squads, missing + missing_locked + missing_slow, locked, slow, settings, previous, counts)
 
     history.append({"date": today, "counts": counts})
     with open("REPORT.md", "w", encoding="utf-8") as file:
