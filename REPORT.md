@@ -8,10 +8,10 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 579 | first check |
-| 15+ | 231 | first check |
-| 20+ | 74 | first check |
-| 25+ | 17 | first check |
+| 10+ | 579 | +0 |
+| 15+ | 231 | +0 |
+| 20+ | 74 | +0 |
+| 25+ | 17 | +0 |
 
 ## Top 10 mod moves
 
