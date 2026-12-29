@@ -6,8 +6,8 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 579 | first check |
-| 15+ | 231 | first check |
+| 10+ | 580 | first check |
+| 15+ | 232 | first check |
 | 20+ | 74 | first check |
 | 25+ | 17 | first check |
 
@@ -20,13 +20,13 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 | +7 | 5-dot gold Health Diamond (+19 speed) | Wampa | The Armorer | ⭐ SEE | 5-dot gold Health Diamond (+12 speed) |
 | +6 | 5-dot purple Speed Square (+19 speed) | Rey (Jedi Training) | Hermit Yoda | ⭐ JML | 6-dot gray Speed Square (+13 speed) |
 | +32 | 6-dot gray Crit Damage Arrow (speed arrow) | Bo-Katan Kryze | Second Sister | Inquisition | none, use a spare |
-| +26 | 5-dot blue Health Arrow (speed arrow) | 50R-T | Jolee Bindo | Jedi | 5-dot gold Health Arrow (+4 speed) |
 | +16 | 5-dot blue Defense Triangle (+16 speed) | Kelleran Beq | The Mandalorian | Bounty Hunters | none, use a spare |
-| +15 | 5-dot blue Health Arrow (speed arrow) | Amilyn Holdo | Darth Traya | Sith | 5-dot gold Health Arrow (+15 speed) |
+| +15 | 5-dot blue Health Arrow (speed arrow) | 50R-T | Darth Traya | Sith | 5-dot gold Health Arrow (+15 speed) |
 | +15 | 5-dot purple Speed Cross (+15 speed) | Rey (Jedi Training) | Fifth Brother | Inquisition | none, use a spare |
 | +15 | 5-dot gold Crit Chance Circle (+15 speed) | Crosshair (Scarred) | Dark Trooper | Imp Troopers | none, use a spare |
 | +15 | 5-dot gold Speed Diamond (+15 speed) | First Order Officer | Ewok Elder | Ewoks | none, use a spare |
 | +11 | 5-dot gold Crit Chance Cross (+15 speed) | IG-88 | ARC Trooper | 501st | 5-dot green Crit Chance Cross (+4 speed) |
+| +11 | 5-dot gold Health Triangle (+16 speed) | Bo-Katan Kryze | Dark Trooper | Imp Troopers | 5-dot gray Health Triangle (+5 speed) |
 
 ## Bigger upgrades for top squads
 
@@ -54,7 +54,7 @@ These gain 10+ speed but come from your other squads, so that team gets slower. 
 
 ## Wrong main stats
 
-189 mods in your squads have a main stat top players rarely use. Swaps keep the same set and the same speed or better. Treat this as a guide: your own builds can differ. Source: swgoh.gg, most common main stats among the top 1,000 Kyber players, checked December 28, 2026.
+188 mods in your squads have a main stat top players rarely use. Swaps keep the same set and the same speed or better. Treat this as a guide: your own builds can differ. Source: swgoh.gg, most common main stats among the top 1,000 Kyber players, checked December 28, 2026.
 
 | Character | Squad | Slot | You have | Top players use | Possible swap |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ These gain 10+ speed but come from your other squads, so that team gets slower. 
 | Jedi Knight Revan | ⭐ JML | Circle | Protection | Health | no close match equipped, check your spares |
 | Jedi Knight Revan | ⭐ JML | Cross | Defense | Health | no close match equipped, check your spares |
 
-...and 159 more, shown as you fix these.
+...and 158 more, shown as you fix these.
 
 ## Best mods to upgrade
 
@@ -120,10 +120,10 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Sith Empire | 110 | Sith Marauder (+86) |
 | Grievous | 66 | B2 Super Battle Droid (+57) |
 | 501st | 99 | ARC Trooper (+52) |
-| Sith | 73 | Savage Opress (+56) |
+| Sith | 75 | Savage Opress (+56) |
 | Starkiller | 111 | Visas Marr (+90) |
 | Commander Luke | 117 | Han Solo (+75) |
-| Imp Troopers | 72 | Colonel Starck (+60) |
+| Imp Troopers | 67 | Dark Trooper (+40) |
 | Dark Mandos | 82 | Gar Saxon (+61) |
 | Gungans | 79 | Gungan Phalanx (+68) |
 | Inquisition | 67 | Second Sister (+34) |
@@ -133,7 +133,7 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Nightsister | 82 | Merrin (+74) |
 | Ewoks | 79 | Logray (+63) |
 | Phasma | 84 | First Order TIE Pilot (+74) |
-| Jedi | 113 | Jolee Bindo (+81) |
+| Jedi | 118 | Jolee Bindo (+107) |
 | Empire | 106 | Royal Guard (+98) |
 
 ## Mods with no speed

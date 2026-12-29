@@ -6988,15 +6988,15 @@
     "total_speed": 10
    },
    {
-    "id": "qgsnplsRTim9ICTe1jnbzw",
+    "id": "0pDDRuliQ6GIoDPMFUaMDA",
     "set": 2,
     "dots": 5,
     "slot": 4,
     "level": 15,
-    "tier": 3,
-    "primary": 53,
-    "speed": 3,
-    "total_speed": 3
+    "tier": 4,
+    "primary": 16,
+    "speed": 15,
+    "total_speed": 15
    },
    {
     "id": "KmI7sfqeTJWQ6K7ZAaTszA",
@@ -7935,7 +7935,7 @@
     "dots": 5,
     "slot": 2,
     "level": 15,
-    "tier": 2,
+    "tier": 3,
     "primary": 5,
     "speed": 0,
     "total_speed": 30
@@ -11176,15 +11176,15 @@
     "total_speed": 10
    },
    {
-    "id": "dGRfHSDtSGe6NIDJ32zmhQ",
-    "set": 1,
+    "id": "JnUDsNMaT4mviOZi6-3Xhg",
+    "set": 2,
     "dots": 5,
     "slot": 2,
     "level": 15,
-    "tier": 1,
-    "primary": 5,
-    "speed": 0,
-    "total_speed": 30
+    "tier": 2,
+    "primary": 48,
+    "speed": 4,
+    "total_speed": 4
    },
    {
     "id": "8GDQwayDQqOteBMN1pJzwg",
@@ -15960,15 +15960,15 @@
     "total_speed": 14
    },
    {
-    "id": "25-RGYo_R_W2bM3IR14N-g",
+    "id": "Jyr0_GbZRZSvEbIbXhkJ5g",
     "set": 1,
     "dots": 5,
     "slot": 2,
     "level": 15,
-    "tier": 5,
-    "primary": 55,
-    "speed": 4,
-    "total_speed": 4
+    "tier": 3,
+    "primary": 5,
+    "speed": 0,
+    "total_speed": 30
    },
    {
     "id": "-Fj3oDVrRXCqwqoenjQfag",
@@ -16485,12 +16485,12 @@
     "total_speed": 9
    },
    {
-    "id": "Jyr0_GbZRZSvEbIbXhkJ5g",
+    "id": "t3rD2OhOTXynrwl-AQUpyw",
     "set": 1,
     "dots": 5,
     "slot": 2,
     "level": 15,
-    "tier": 3,
+    "tier": 1,
     "primary": 5,
     "speed": 0,
     "total_speed": 30
