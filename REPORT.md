@@ -2,63 +2,116 @@
 
 Updated December 29, 2026. Equipped mods only: the game doesn't share your loose mods.
 
-**Main characters are a guess:** your 50 highest by relic level. List your real teams in settings.json for better advice.
-
 ## Speed mods you have equipped
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 579 | +0 |
-| 15+ | 231 | +0 |
-| 20+ | 74 | +0 |
-| 25+ | 17 | +0 |
+| 10+ | 579 | first check |
+| 15+ | 231 | first check |
+| 20+ | 74 | first check |
+| 25+ | 17 | first check |
 
 ## Top 10 mod moves
 
-Each keeps finished sets on the receiving character intact. Moving mods costs credits, so start at the top.
+⭐ marks your top squads, which get first pick. Good mods only come from holding characters (anyone not in a squad), who take the old mod in return. Finished sets in your squads stay intact. Moving mods costs credits.
 
-| Speed gained | Move this mod | From | To | Replaces |
-|---|---|---|---|---|
-| +28 | 6-dot green Health Arrow (speed arrow) | CT-5555 "Fives" | Jolee Bindo | 5-dot gold Health Arrow (+4 speed) |
-| +18 | 6-dot blue Crit Damage Triangle (+23 speed) | Starkiller | Sith Marauder | 5-dot blue Crit Damage Triangle (+5 speed) |
-| +14 | 6-dot gray Offense Diamond (+19 speed) | Mother Talzin | Gungan Boomadier | 5-dot gray Offense Diamond (+5 speed) |
-| +12 | 5-dot gold Speed Diamond (+21 speed) | Darth Nihilus | Rey (Jedi Training) | 5-dot gold Crit Damage Diamond (+9 speed) |
-| +11 | 6-dot gray Speed Triangle (+26 speed) | C-3PO | Qui-Gon Jinn | 6-dot gray Speed Triangle (+15 speed) |
-| +10 | 5-dot gold Crit Damage Diamond (+19 speed) | Geonosian Spy | Sith Marauder | 5-dot gold Crit Damage Diamond (+9 speed) |
-| +10 | 6-dot blue Defense Square (+23 speed) | Obi-Wan Kenobi (Old Ben) | First Order Stormtrooper | 6-dot gray Defense Square (+13 speed) |
-| +9 | 6-dot purple Speed Cross (+22 speed) | C-3PO | Scout Trooper | 6-dot gray Speed Cross (+13 speed) |
-| +9 | 6-dot gray Speed Circle (+23 speed) | CT-7567 "Rex" | Darth Sidious | 6-dot green Speed Circle (+14 speed) |
-| +7 | 5-dot gold Offense Triangle (+20 speed) | Mother Talzin | Grand Master Yoda | 6-dot blue Offense Triangle (+13 speed) |
+| Speed gained | Move this mod | From | To | Squad | Old mod to hand back |
+|---|---|---|---|---|---|
+| +7 | 5-dot gold Health Diamond (+19 speed) | Wampa | The Armorer | ⭐ SEE | 5-dot gold Health Diamond (+12 speed) |
+| +6 | 5-dot purple Speed Square (+19 speed) | Rey (Jedi Training) | Hermit Yoda | ⭐ JML | 6-dot gray Speed Square (+13 speed) |
+| +5 | 6-dot green Speed Diamond (+19 speed) | Grand Admiral Thrawn | General Hux | ⭐ First Order | 6-dot gray Speed Diamond (+14 speed) |
+| +32 | 6-dot gray Crit Damage Arrow (speed arrow) | Bo-Katan Kryze | Second Sister | Inquisition | none, use a spare |
+| +30 | 5-dot blue Health Arrow (speed arrow) | 50R-T | Savage Opress | Sith | 5-dot gold Health Arrow (no speed) |
+| +27 | 6-dot gray Tenacity Arrow (speed arrow) | Juhani | IG-100 MagnaGuard | Grievous | 5-dot blue Tenacity Arrow (+5 speed) |
+| +26 | 5-dot blue Health Arrow (speed arrow) | Amilyn Holdo | Jolee Bindo | Jedi | 5-dot gold Health Arrow (+4 speed) |
+| +21 | 6-dot gray Potency Diamond (+21 speed) | Darth Vader | Ewok Elder | Ewoks | none, use a spare |
+| +20 | 6-dot green Potency Triangle (+20 speed) | Darth Vader | The Mandalorian | Bounty Hunters | none, use a spare |
+| +17 | 6-dot gray Speed Cross (+17 speed) | Darth Sidious | Fifth Brother | Inquisition | none, use a spare |
 
-## Quick fixes on main characters
+## Quick fixes
 
-| Character | Problem |
-|---|---|
-| Rey (Jedi Training) | Set bonus incomplete: 3 Speed, 1 Crit Damage, 2 Potency |
+| Character | Squad | Problem |
+|---|---|---|
+| Dark Trooper | Imp Troopers | Empty: Circle |
+| Fifth Brother | Inquisition | Empty: Cross |
+| Second Sister | Inquisition | Empty: Arrow |
+| The Mandalorian | Bounty Hunters | Empty: Triangle |
+| Ewok Elder | Ewoks | Empty: Diamond |
+| First Order Executioner | Phasma | Set bonus incomplete: 3 Health, 3 Crit Chance |
+| First Order SF TIE Pilot | Phasma | Set bonus incomplete: 3 Crit Damage, 3 Crit Chance |
 
 ## Best mods to upgrade
 
-| Speed | On | Mod | Do this |
-|---|---|---|---|
-| 19 | Rey (Jedi Training) | 5-dot purple Speed Square (+19 speed) | Slice up a color |
-| 18 | Jedi Knight Luke Skywalker | 5-dot gold Health Square (+18 speed) | Slice to 6 dots |
-| 18 | Qui-Gon Jinn | 5-dot gold Health Diamond (+18 speed) | Slice to 6 dots |
-| 16 | Qui-Gon Jinn | 5-dot gold Health Square (+16 speed) | Slice to 6 dots |
-| 15 | First Order Officer | 5-dot gold Speed Diamond (+15 speed) | Slice to 6 dots |
-| 15 | Jolee Bindo | 5-dot gold Health Cross (+15 speed) | Slice to 6 dots |
-| 15 | Rey (Jedi Training) | 5-dot purple Speed Cross (+15 speed) | Slice up a color |
-| 12 | Captain Tarpals | 5-dot blue Health Square (+12 speed) | Slice up a color |
-| 12 | First Order Officer | 5-dot purple Speed Circle (+12 speed) | Slice up a color |
-| 10 | Captain Tarpals | 5-dot blue Offense Diamond (+10 speed) | Slice up a color |
+| Speed | On | Squad | Mod | Do this |
+|---|---|---|---|---|
+| 18 | Jedi Knight Luke Skywalker | JML | 5-dot gold Health Square (+18 speed) | Slice to 6 dots |
+| 21 | Darth Nihilus | Sith | 5-dot gold Speed Diamond (+21 speed) | Slice to 6 dots |
+| 21 | Captain Phasma | Phasma | 5-dot gold Speed Cross (+21 speed) | Slice to 6 dots |
+| 20 | Mother Talzin | Nightsister | 5-dot gold Offense Triangle (+20 speed) | Slice to 6 dots |
+| 19 | Geonosian Spy | Geo | 5-dot gold Crit Damage Diamond (+19 speed) | Slice to 6 dots |
+| 18 | Poggle the Lesser | Geo | 5-dot gold Health Triangle (+18 speed) | Slice to 6 dots |
+| 18 | Qui-Gon Jinn | Jedi | 5-dot gold Health Diamond (+18 speed) | Slice to 6 dots |
+| 16 | CT-21-0408 "Echo" | 501st | 5-dot gold Offense Triangle (+16 speed) | Slice to 6 dots |
+| 16 | Qui-Gon Jinn | Jedi | 5-dot gold Health Square (+16 speed) | Slice to 6 dots |
+| 15 | B1 Battle Droid | Grievous | 5-dot gold Potency Diamond (+15 speed) | Slice to 6 dots |
 
-## Mods with no speed on main characters
+## Squad speed
+
+Speed added by mods. Characters marked slow on purpose aren't listed as the slowest.
+
+| Squad | Average | Slowest member |
+|---|---|---|
+| ⭐ First Order | 108 | First Order Stormtrooper (+104) |
+| ⭐ GMOBK | 119 | Ahsoka Tano (Snips) (+104) |
+| ⭐ Leia | 110 | Captain Drogan (+113) |
+| ⭐ JML | 114 | Hermit Yoda (+102) |
+| ⭐ SEE | 116 | Wat Tambor (+110) |
+| Sith Empire | 110 | Sith Marauder (+86) |
+| Grievous | 66 | B2 Super Battle Droid (+57) |
+| 501st | 99 | ARC Trooper (+52) |
+| Sith | 73 | Savage Opress (+56) |
+| Starkiller | 111 | Visas Marr (+90) |
+| Commander Luke | 117 | Han Solo (+75) |
+| Imp Troopers | 72 | Colonel Starck (+60) |
+| Dark Mandos | 82 | Gar Saxon (+61) |
+| Gungans | 79 | Gungan Phalanx (+68) |
+| Inquisition | 67 | Second Sister (+34) |
+| Phoenix | 86 | Sabine Wren (+58) |
+| Geo | 97 | Geonosian Soldier (+79) |
+| Bounty Hunters | 89 | Boushh (Leia Organa) (+66) |
+| Nightsister | 82 | Merrin (+74) |
+| Ewoks | 79 | Logray (+63) |
+| Phasma | 84 | First Order TIE Pilot (+74) |
+| Jedi | 113 | Jolee Bindo (+81) |
+
+## Mods with no speed
 
 Replace these when you can. Some tanks and special builds are fine without speed.
 
-Nothing this week.
+| Character | Squad | Mod |
+|---|---|---|
+| Savage Opress | Sith | 5-dot gold Health Arrow (no speed) |
 
-<details><summary>Characters treated as main</summary>
+## Holding characters with empty slots
 
-Supreme Leader Kylo Ren, General Kenobi, Grand Master Yoda, Jedi Master Kenobi, R2-D2, Bastila Shan, Bastila Shan (Fallen), Boss Nass, Bossk, Captain Drogan, Captain Rex, Captain Tarpals, Commander Ahsoka Tano, Commander Luke Skywalker, Darth Malak, Darth Revan, Darth Sidious, Darth Vader, Emperor Palpatine, First Order Officer, First Order Stormtrooper, General Grievous, General Hux, General Skywalker, Geonosian Brood Alpha, Grand Admiral Thrawn, Gungan Boomadier, HK-47, Jango Fett, Jedi Knight Anakin, Jedi Knight Luke Skywalker, Jedi Knight Revan, Jedi Master Luke Skywalker, Jolee Bindo, Kylo Ren, Leia Organa, Mace Windu, Mara Jade, The Emperor's Hand, Padmé Amidala, Princess Kneesaa, Qui-Gon Jinn, Rey (Jedi Training), Scout Trooper, Shaak Ti, Sith Eternal Emperor, Sith Marauder, Sith Trooper, The Armorer, Threepio & Chewie, Wat Tambor
+129 empty slots on 76 characters. Fill them with gold mods your squads don't need, starting at the top. Listed by relic, then gear.
 
-</details>
+| Character | Level | Empty slots |
+|---|---|---|
+| Padawan Sabine Wren | Relic 6 | Arrow, Diamond, Cross |
+| Rebel Officer Leia Organa | Relic 6 | Diamond, Triangle |
+| Captain Han Solo | Relic 5 | Circle |
+| Mon Mothma | Relic 5 | Arrow |
+| Director Krennic | Relic 4 | Arrow |
+| Admiral Ackbar | Relic 3 | Arrow |
+| Biggs Darklighter | Relic 3 | Arrow |
+| Carth Onasi | Relic 1 | Square |
+| Cara Dune | Gear 13 | Arrow, Triangle, Cross |
+| Dengar | Gear 13 | Arrow, Diamond |
+| Fennec Shand | Gear 13 | Arrow |
+| Master Qui-Gon | Gear 13 | Diamond |
+| Paz Vizsla | Gear 13 | Diamond, Cross |
+| Saw Gerrera | Gear 13 | Cross |
+| Coruscant Underworld Police | Gear 12 | Arrow |
+
+**Slow on purpose, so never told to add speed:** Baze Malbus; Droideka; Kylo Ren (Unmasked)
