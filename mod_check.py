@@ -42,6 +42,20 @@ def post(path, body, wait=0):
             time.sleep(5)
 
 
+def read_wants(data, roster):
+    """Return {character id: {"sets": {set number: how many}, "stats": {slot number: [main stats]}}} from main_stats.json."""
+    ids = {c["name"].lower(): c["id"] for c in roster}
+    set_numbers = {name: number for number, name in SETS.items()}
+    wants = {}
+    for name, info in data.get("characters", {}).items():
+        if name.lower() in ids and info.get("Sets"):
+            sets = Counter()
+            for label in info["Sets"]:
+                sets[set_numbers[label]] += SET_SIZE[set_numbers[label]]
+            wants[ids[name.lower()]] = {"sets": dict(sets), "stats": {n: info[SLOTS[n]] for n in SLOTS if SLOTS[n] in info}}
+    return wants
+
+
 def get_unit_info(meta):
     """Return {unit id: (display name, is_character)}. Falls back to ids if this fails."""
     try:
@@ -123,13 +137,20 @@ def spare_in_set(mods, mod):
     return count % SET_SIZE.get(mod["set"], 2) != 0
 
 
-def read_main_stats(data, roster):
-    """Return {(character id, slot number): [good main stats]} from main_stats.json."""
+def read_main_stats(data, roster, also_fine=None):
+    """Return {(character id, slot number): [good main stats]} from main_stats.json,
+    plus your own exceptions from also_fine in settings.json."""
     ids = {c["name"].lower(): c["id"] for c in roster}
     slot_numbers = {name: number for number, name in SLOTS.items()}
-    return {(ids[name.lower()], slot_numbers[slot]): stats
+    good = {(ids[name.lower()], slot_numbers[slot]): list(stats)
             for name, slots in data.get("characters", {}).items() if name.lower() in ids
-            for slot, stats in slots.items()}
+            for slot, stats in slots.items() if slot in slot_numbers}
+    for name, slots in (also_fine or {}).items():
+        for slot, stats in slots.items():
+            key = (ids.get(name.lower()), slot_numbers.get(slot))
+            if key in good:
+                good[key] += stats
+    return good
 
 
 def find_wrong_stats(roster, main_list, priority, squad_of, locked, good_stats, moves):
@@ -183,6 +204,9 @@ def find_moves(roster, priority, locked, settings, good_stats):
                 good = good_stats.get((taker["id"], mod["slot"]))
                 if good:        # never suggest a main stat top players avoid
                     right_stat = STAT_NAMES.get(mod["primary"]) in good
+                    kept = settings.get("also_fine", {}).get(taker["name"], {}).get(SLOTS[mod["slot"]], [])
+                    if old and STAT_NAMES.get(old["primary"]) in kept:
+                        continue
                 else:
                     right_stat = old is None or old["primary"] == mod["primary"] or mod["primary"] == SPEED
                 if gain >= settings["minimum_speed_gain"] and right_stat:
@@ -241,6 +265,49 @@ def find_borrows(roster, priority, locked, settings, good_stats, moves, limit=5)
     return picks
 
 
+def find_gaps(roster, wants):
+    """For every empty slot on a leveled character, pick the set to look for.
+
+    Prefers a set that the empty slots can finish. Returns {slot: {set name: [characters]}}.
+    """
+    gaps = {}
+    for c in sorted(roster, key=lambda c: (-c["relic"], -c["gear"], c["name"])):
+        if c["level"] < 85 or c["id"] not in wants:
+            continue
+        have = Counter(m["set"] for m in c["mods"].values())
+        need = {s: n - have[s] for s, n in wants[c["id"]]["sets"].items() if n > have[s]}
+        empty = [n for n in SLOTS if n not in c["mods"]]
+        while empty and need:
+            # how many more mods until this set's next bonus
+            step = {s: (n % SET_SIZE[s]) or SET_SIZE[s] for s, n in need.items()}
+            pick = min(need, key=lambda s: (step[s] > len(empty), step[s], -SET_SIZE[s]))
+            finishes = step[pick] <= len(empty)
+            for _ in range(min(step[pick], len(empty))):
+                slot = empty.pop(0)
+                stats = wants[c["id"]]["stats"].get(slot) or []
+                note = "" if slot in (1, 3) or not stats else f" ({' or '.join(stats[:2]).lower()})"
+                gaps.setdefault(slot, {}).setdefault(SETS[pick], []).append(c["name"] + note + (" ✓" if finishes else ""))
+            need[pick] -= step[pick]
+            if need[pick] <= 0:
+                del need[pick]
+        for slot in empty:
+            gaps.setdefault(slot, {}).setdefault("Any set", []).append(c["name"])
+    return gaps
+
+
+def count_off_set(roster, wants):
+    """Characters with six mods whose finished sets don't match what top players use."""
+    off = []
+    for c in sorted(roster, key=lambda c: (-c["relic"], -c["gear"], c["name"])):
+        if c["id"] in wants and len(c["mods"]) == 6:
+            have = Counter(m["set"] for m in c["mods"].values())
+            match = sum(min(have[s], n) for s, n in wants[c["id"]]["sets"].items())
+            if match <= 2:
+                want = " + ".join(f"{n} {SETS.get(s, '?')}" for s, n in wants[c["id"]]["sets"].items())
+                off.append((c["name"], want))
+    return off
+
+
 def describe(mod):
     color = COLORS.get(mod["tier"], "")
     if mod["primary"] == SPEED:
@@ -260,7 +327,7 @@ def table(headers, rows):
             *["| " + " | ".join(map(clean, row)) + " |" for row in rows], ""]
 
 
-def build_report(player, roster, squads, missing, locked, slow, settings, previous, counts, stats_data):
+def build_report(player, roster, squads, missing, locked, slow, settings, previous, counts, stats_data, wants):
     by_id = {c["id"]: c for c in roster}
     priority, squad_of = {}, {}
     for squad in squads:
@@ -268,7 +335,7 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
             priority.setdefault(unit_id, squad["priority"])
             squad_of.setdefault(unit_id, squad["name"])
     main_list = [by_id[i] for i in priority]        # top squads come first
-    good_stats = read_main_stats(stats_data, roster)
+    good_stats = read_main_stats(stats_data, roster, settings.get("also_fine"))
     moves = find_moves(roster, priority, locked | slow, settings, good_stats)
     wrong = find_wrong_stats(roster, main_list, priority, squad_of, locked, good_stats, moves)
     fixes, upgrades, weak = [], [], []
@@ -341,16 +408,23 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
     lines += table(["Character", "Squad", "Mod"], weak[:20])
     if len(weak) > 20:
         lines += [f"...and {len(weak) - 20} more.", ""]
-    holding = sorted((c for c in roster if c["id"] not in priority and c["level"] >= 50 and len(c["mods"]) < 6),
-                     key=lambda c: (-c["relic"], -c["gear"], c["name"]))
-    gaps = sum(6 - len(c["mods"]) for c in holding)
-    lines += ["## Holding characters with empty slots", "",
-              f"{gaps} empty slots on {len(holding)} characters. Fill them with gold mods your squads don't need, "
-              "starting at the top. Listed by relic, then gear.", ""]
-    lines += table(["Character", "Level", "Empty slots"],
-                   [(c["name"], f"Relic {c['relic']}" if c["relic"] else f"Gear {c['gear']}",
-                     "All 6" if not c["mods"] else ", ".join(SLOTS[n] for n in SLOTS if n not in c["mods"]))
-                    for c in holding[:15]])
+    gaps = find_gaps(roster, wants)
+    total = sum(len(names) for sets in gaps.values() for names in sets.values())
+    if not wants:
+        lines += ["**The Kyber set list (main_stats.json) is missing or out of date,** so the next section is empty.", ""]
+    lines += ["## Empty slots, by set to look for", "",
+              f"{total} empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber "
+              "players, strongest characters first. ✓ means it completes a set bonus.", ""]
+    for slot in sorted(gaps, key=lambda n: -sum(map(len, gaps[n].values()))):
+        lines += [f"### {SLOTS[slot]} ({sum(map(len, gaps[slot].values()))})", ""]
+        for label, names in sorted(gaps[slot].items(), key=lambda g: (g[0] == "Any set", -len(g[1]))):
+            lines += [f"- **{label}** ({len(names)}): " + "; ".join(names)]
+        lines += [""]
+    holding = [c for c in roster if c["id"] not in priority]
+    off = count_off_set(holding, wants)
+    lines += ["## Holding characters wearing the wrong sets", "",
+              f"{len(off)} characters have six mods, but two or fewer match the sets top players use. Worth fixing only when you use them.", ""]
+    lines += [f"- {name}: wants {want}" for name, want in off[:15]] + [""]
     if settings["never_touch"]:
         lines += ["**Protected, so never used in a move:** " + "; ".join(settings["never_touch"]), ""]
     if slow:
@@ -380,6 +454,8 @@ def main():
     meta = post("metadata", {"payload": {}, "enums": False}, wait=120)
     player = post("player", {"payload": {"allyCode": ally_code}, "enums": False}, wait=30)
     roster = read_roster(player, get_unit_info(meta))
+    stats_data = load("main_stats.json", {})
+    wants = read_wants(stats_data, roster)
     if not any(c["mods"] for c in roster):
         sys.exit("No equipped mods came back, so the old report was left alone.")
 
@@ -395,7 +471,7 @@ def main():
     history = [entry for entry in history if entry["date"] != today]    # a re-run replaces today's entry
     previous = history[-1]["counts"] if history else {}
     report = build_report(player, roster, squads, missing + missing_locked + missing_slow, locked, slow, settings, previous, counts,
-                          load("main_stats.json", {}))
+                          stats_data, wants)
 
     history.append({"date": today, "counts": counts})
     with open("REPORT.md", "w", encoding="utf-8") as file:
@@ -403,7 +479,7 @@ def main():
     with open("history.json", "w", encoding="utf-8") as file:
         json.dump(history[-104:], file, indent=1)
     with open("roster.json", "w", encoding="utf-8") as file:
-        json.dump([{**c, "mods": list(c["mods"].values())} for c in roster], file, indent=1)
+        json.dump([{**c, "mods": list(c["mods"].values()), "wants": wants.get(c["id"])} for c in roster], file, indent=1)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as file:
             file.write(report)

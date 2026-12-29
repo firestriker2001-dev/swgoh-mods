@@ -32,6 +32,10 @@
   "fast_mod_speed": 15,
   "decent_mod_speed": 10,
   "minimum_speed_gain": 5,
+  "also_fine": {
+    "Darth Traya": {"Arrow": ["Critical Avoidance"]},
+    "Savage Opress": {"Arrow": ["Critical Avoidance"]}
+  },
   "borrow_speed_gain": 10,
   "moves_per_week": 10
 }
