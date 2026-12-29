@@ -101,13 +101,18 @@ def match_names(wanted, roster):
     return found, missing
 
 
-def pick_mains(roster, settings):
-    chosen, missing = match_names(settings["main_characters"], roster)
-    if settings["main_characters"]:
-        return chosen, missing
-    ranked = sorted(roster, key=lambda c: (c["relic"], c["gear"], sum(m["total_speed"] for m in c["mods"].values())),
-                    reverse=True)
-    return {c["id"] for c in ranked[:settings["auto_main_count"]] if c["level"] >= 50}, []
+def read_squads(settings, roster):
+    """Return (squads, missing names). Top squads get priority 1, the others 2."""
+    squads, missing = [], []
+    for priority, group in ((1, "top_squads"), (2, "other_squads")):
+        for name, members in settings.get(group, {}).items():
+            ids = []
+            for member in members:
+                found, not_found = match_names([member], roster)
+                ids += sorted(found)
+                missing += not_found
+            squads.append({"name": name, "priority": priority, "ids": ids})
+    return squads, missing
 
 
 def spare_in_set(mods, mod):
@@ -116,18 +121,22 @@ def spare_in_set(mods, mod):
     return count % SET_SIZE.get(mod["set"], 2) != 0
 
 
-def find_moves(roster, mains, locked, settings):
-    """Pair fast mods on side characters with slower slots on main characters, biggest gain first."""
+def find_moves(roster, priority, locked, settings):
+    """Pair fast mods on characters outside your squads with slower slots inside them.
+
+    `priority` is {character id: 1 or 2}. Up to half the list goes to top squads, which
+    also get first pick of the mods. The other squads fill the rest.
+    """
     loadout = {c["id"]: dict(c["mods"]) for c in roster}
     options = []
     for giver in roster:
-        if giver["id"] in mains or giver["id"] in locked:
+        if giver["id"] in priority or giver["id"] in locked:
             continue
         for mod in giver["mods"].values():
             if mod["total_speed"] < settings["fast_mod_speed"] or mod["dots"] < 5:
                 continue
             for taker in roster:
-                if taker["id"] not in mains or taker["id"] in locked:
+                if taker["id"] not in priority or taker["id"] in locked:
                     continue
                 old = taker["mods"].get(mod["slot"])
                 gain = mod["total_speed"] - (old["total_speed"] if old else 0)
@@ -135,21 +144,25 @@ def find_moves(roster, mains, locked, settings):
                 if gain >= settings["minimum_speed_gain"] and same_primary:
                     options.append((gain, taker["relic"], giver, taker, mod, old))
     options.sort(key=lambda o: (-o[0], -o[1], o[2]["name"], o[3]["name"]))
+
     moves, used_mods, filled = [], set(), set()
-    for gain, _, giver, taker, mod, old in options:
-        slot = (taker["id"], mod["slot"])
-        if mod["id"] in used_mods or slot in filled:
-            continue
-        current = loadout[taker["id"]]
-        if old and old["set"] != mod["set"] and not spare_in_set(current, old):
-            continue
-        used_mods.add(mod["id"])
-        filled.add(slot)
-        current[mod["slot"]] = mod
-        moves.append({"gain": gain, "from": giver["name"], "to": taker["name"], "mod": mod, "old": old})
-        if len(moves) == settings["moves_per_week"]:
-            break
-    return moves
+    total = settings["moves_per_week"]
+    for level, limit in ((1, (total + 1) // 2), (2, total), (1, total)):
+        for gain, _, giver, taker, mod, old in options:
+            if len(moves) >= limit:
+                break
+            slot = (taker["id"], mod["slot"])
+            if priority[taker["id"]] != level or mod["id"] in used_mods or slot in filled:
+                continue
+            current = loadout[taker["id"]]
+            if old and old["set"] != mod["set"] and not spare_in_set(current, old):
+                continue
+            used_mods.add(mod["id"])
+            filled.add(slot)
+            current[mod["slot"]] = mod
+            moves.append({"gain": gain, "from": giver["name"], "to": taker["name"], "to_id": taker["id"],
+                          "level": level, "mod": mod, "old": old})
+    return sorted(moves, key=lambda m: (m["level"], -m["gain"]))
 
 
 def describe(mod):
@@ -171,52 +184,81 @@ def table(headers, rows):
             *["| " + " | ".join(map(clean, row)) + " |" for row in rows], ""]
 
 
-def build_report(player, roster, mains, missing, locked, settings, previous, counts):
-    main_list = sorted((c for c in roster if c["id"] in mains), key=lambda c: (-c["relic"], c["name"]))
-    moves = find_moves(roster, mains, locked, settings)
+def build_report(player, roster, squads, missing, locked, settings, previous, counts):
+    by_id = {c["id"]: c for c in roster}
+    priority, squad_of = {}, {}
+    for squad in squads:
+        for unit_id in squad["ids"]:
+            priority.setdefault(unit_id, squad["priority"])
+            squad_of.setdefault(unit_id, squad["name"])
+    main_list = [by_id[i] for i in priority]        # top squads come first
+    moves = find_moves(roster, priority, locked, settings)
     fixes, upgrades, weak = [], [], []
     for c in main_list:
         empty = [SLOTS[s] for s in SLOTS if s not in c["mods"]]
         if empty:
-            fixes.append((c["name"], "Empty: " + ", ".join(empty)))
+            fixes.append((c["name"], squad_of[c["id"]], "Empty: " + ", ".join(empty)))
         low = [SLOTS[m["slot"]] for m in c["mods"].values() if m["level"] < 15]
         if low:
-            fixes.append((c["name"], "Below level 15: " + ", ".join(low)))
+            fixes.append((c["name"], squad_of[c["id"]], "Below level 15: " + ", ".join(low)))
         sets = Counter(m["set"] for m in c["mods"].values())
         if not empty and sum(n // SET_SIZE.get(s, 2) * SET_SIZE.get(s, 2) for s, n in sets.items()) < 6:
-            fixes.append((c["name"], "Set bonus incomplete: " + ", ".join(f"{n} {SETS.get(s, '?')}" for s, n in sets.items())))
+            fixes.append((c["name"], squad_of[c["id"]], "Set bonus incomplete: " + ", ".join(f"{n} {SETS.get(s, '?')}" for s, n in sets.items())))
         for m in c["mods"].values():
             if m["dots"] == 5 and m["level"] == 15:
                 if m["tier"] == 5 and m["speed"] >= settings["fast_mod_speed"]:
-                    upgrades.append((m["speed"], c["name"], describe(m), "Slice to 6 dots"))
+                    upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice to 6 dots"))
                 elif m["tier"] < 5 and m["speed"] >= settings["decent_mod_speed"]:
-                    upgrades.append((m["speed"], c["name"], describe(m), "Slice up a color"))
+                    upgrades.append((m["speed"], c["name"], squad_of[c["id"]], describe(m), "Slice up a color"))
             if m["total_speed"] == 0 and m["dots"] < 6:
-                weak.append((c["name"], describe(m)))
-    upgrades.sort(key=lambda u: -u[0])
+                weak.append((c["name"], squad_of[c["id"]], describe(m)))
+    fixes.sort(key=lambda f: 0 if f[2].startswith("Empty") else 1)      # empty slots first
+    top_names = {q["name"] for q in squads if q["priority"] == 1}
+    upgrades.sort(key=lambda u: (u[2] not in top_names, -u[0]))         # top squads first
+    speeds = []
+    for squad in squads:
+        members = [(sum(m["total_speed"] for m in by_id[i]["mods"].values()), by_id[i]["name"]) for i in squad["ids"]]
+        if members:
+            slowest = min(members)
+            speeds.append((("⭐ " if squad["priority"] == 1 else "") + squad["name"],
+                           round(sum(x[0] for x in members) / len(members)), f"{slowest[1]} (+{slowest[0]})"))
 
     lines = [f"# Mod check for {player.get('name', 'player')}", "",
              f"Updated {datetime.now(timezone.utc):%B %d, %Y}. Equipped mods only: the game doesn't share your loose mods.", ""]
     if missing:
         lines += [f"**Name not found, check the spelling in settings.json:** {', '.join(missing)}", ""]
-    if not settings["main_characters"]:
-        lines += [f"**Main characters are a guess:** your {len(mains)} highest by relic level. "
-                  "List your real teams in settings.json for better advice.", ""]
     lines += ["## Speed mods you have equipped", ""]
     lines += table(["Speed bonus", "Now", "Change since last check"],
                    [(f"{k}+", v, f"{v - previous[k]:+d}" if k in previous else "first check") for k, v in counts.items()])
     lines += [f"## Top {settings['moves_per_week']} mod moves", "",
-              "Each keeps finished sets on the receiving character intact. Moving mods costs credits, so start at the top.", ""]
-    lines += table(["Speed gained", "Move this mod", "From", "To", "Replaces"],
+              "⭐ marks your top squads, which get first pick. Good mods only come from holding characters (anyone "
+              "not in a squad), who take the old mod in return. Finished sets in your squads stay intact. "
+              "Moving mods costs credits.", ""]
+    lines += table(["Speed gained", "Move this mod", "From", "To", "Squad", "Old mod to hand back"],
                    [(f"+{m['gain']}", describe(m["mod"]), m["from"], m["to"],
-                     describe(m["old"]) if m["old"] else "empty slot") for m in moves])
-    lines += ["## Quick fixes on main characters", ""] + table(["Character", "Problem"], fixes[:20])
-    lines += ["## Best mods to upgrade", ""] + table(["Speed", "On", "Mod", "Do this"], upgrades[:10])
-    lines += ["## Mods with no speed on main characters", "",
+                     ("⭐ " if m["level"] == 1 else "") + squad_of[m["to_id"]],
+                     describe(m["old"]) if m["old"] else "none, use a spare") for m in moves])
+    lines += ["## Quick fixes", ""] + table(["Character", "Squad", "Problem"], fixes[:20])
+    lines += ["## Best mods to upgrade", ""] + table(["Speed", "On", "Squad", "Mod", "Do this"], upgrades[:10])
+    lines += ["## Squad speed", "", "Speed added by mods. The slowest member isn't always a problem: some tanks should be slow.", ""]
+    lines += table(["Squad", "Average", "Slowest member"], speeds)
+    lines += ["## Mods with no speed", "",
               "Replace these when you can. Some tanks and special builds are fine without speed.", ""]
-    lines += table(["Character", "Mod"], weak[:20])
-    lines += ["<details><summary>Characters treated as main</summary>", "",
-              ", ".join(c["name"] for c in main_list), "", "</details>", ""]
+    lines += table(["Character", "Squad", "Mod"], weak[:20])
+    if len(weak) > 20:
+        lines += [f"...and {len(weak) - 20} more.", ""]
+    holding = sorted((c for c in roster if c["id"] not in priority and c["level"] >= 50 and len(c["mods"]) < 6),
+                     key=lambda c: (-c["relic"], -c["gear"], c["name"]))
+    gaps = sum(6 - len(c["mods"]) for c in holding)
+    lines += ["## Holding characters with empty slots", "",
+              f"{gaps} empty slots on {len(holding)} characters. Fill them with gold mods your squads don't need, "
+              "starting at the top. Listed by relic, then gear.", ""]
+    lines += table(["Character", "Level", "Empty slots"],
+                   [(c["name"], f"Relic {c['relic']}" if c["relic"] else f"Gear {c['gear']}",
+                     "All 6" if not c["mods"] else ", ".join(SLOTS[n] for n in SLOTS if n not in c["mods"]))
+                    for c in holding[:15]])
+    if settings["never_touch"]:
+        lines += ["**Protected, so never used in a move:** " + "; ".join(settings["never_touch"]), ""]
     return "\n".join(lines)
 
 
@@ -245,15 +287,19 @@ def main():
     if not any(c["mods"] for c in roster):
         sys.exit("No equipped mods came back, so the old report was left alone.")
 
-    mains, missing = pick_mains(roster, settings)
+    squads, missing = read_squads(settings, roster)
+    if not any(squad["ids"] for squad in squads):
+        sys.exit("No squads found. Add at least one to top_squads or other_squads in settings.json.")
     locked, missing_locked = match_names(settings["never_touch"], roster)
     speeds = [m["speed"] for c in roster for m in c["mods"].values()]
     counts = {str(n): sum(s >= n for s in speeds) for n in (10, 15, 20, 25)}
     history = load("history.json", [])
+    today = f"{datetime.now(timezone.utc):%Y-%m-%d}"
+    history = [entry for entry in history if entry["date"] != today]    # a re-run replaces today's entry
     previous = history[-1]["counts"] if history else {}
-    report = build_report(player, roster, mains, missing + missing_locked, locked, settings, previous, counts)
+    report = build_report(player, roster, squads, missing + missing_locked, locked, settings, previous, counts)
 
-    history.append({"date": f"{datetime.now(timezone.utc):%Y-%m-%d}", "counts": counts})
+    history.append({"date": today, "counts": counts})
     with open("REPORT.md", "w", encoding="utf-8") as file:
         file.write(report)
     with open("history.json", "w", encoding="utf-8") as file:

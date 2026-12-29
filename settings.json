@@ -1,8 +1,31 @@
 {
   "ally_code": "422816214",
-  "main_characters": [],
+  "top_squads": {
+    "First Order": ["Supreme Leader Kylo Ren", "First Order Stormtrooper", "Kylo Ren (Unmasked)", "Sith Trooper", "General Hux"],
+    "GMOBK": ["Jedi Master Kenobi", "Padmé Amidala", "General Kenobi", "Commander Ahsoka Tano", "Ahsoka Tano (Snips)"],
+    "Leia": ["Leia Organa", "Captain Drogan", "R2-D2", "Baze Malbus", "Obi-Wan Kenobi (Old Ben)"],
+    "JML": ["Jedi Master Luke Skywalker", "Jedi Knight Revan", "Bastila Shan", "Jedi Knight Luke Skywalker", "Hermit Yoda"],
+    "SEE": ["Sith Eternal Emperor", "The Armorer", "Wat Tambor"]
+  },
+  "other_squads": {
+    "Sith Empire": ["Darth Revan", "Bastila Shan (Fallen)", "HK-47", "Darth Malak", "Sith Marauder"],
+    "Grievous": ["General Grievous", "Droideka", "B1 Battle Droid", "IG-100 MagnaGuard", "B2 Super Battle Droid"],
+    "501st": ["General Skywalker", "ARC Trooper", "CT-5555 \"Fives\"", "CT-7567 \"Rex\"", "CT-21-0408 \"Echo\""],
+    "Sith": ["Darth Traya", "Darth Sion", "Darth Nihilus", "Darth Talon", "Savage Opress"],
+    "Starkiller": ["Emperor Palpatine", "Mara Jade, The Emperor's Hand", "Starkiller", "Visas Marr", "Mace Windu"],
+    "Commander Luke": ["Commander Luke Skywalker", "Threepio & Chewie", "Han Solo", "C-3PO", "Chewbacca"],
+    "Imp Troopers": ["General Veers", "Dark Trooper", "Colonel Starck", "Range Trooper", "Admiral Piett"],
+    "Dark Mandos": ["Maul", "Jango Fett", "Canderous Ordo", "Imperial Super Commando", "Gar Saxon"],
+    "Gungans": ["Boss Nass", "Captain Tarpals", "Gungan Phalanx", "Gungan Boomadier", "Jar Jar Binks"],
+    "Inquisition": ["Fifth Brother", "Seventh Sister", "Ninth Sister", "Eighth Brother", "Second Sister"],
+    "Phoenix": ["Hera Syndulla", "Ezra Bridger", "Kanan Jarrus", "Sabine Wren", "Captain Rex"],
+    "Geo": ["Geonosian Brood Alpha", "Sun Fac", "Geonosian Soldier", "Geonosian Spy", "Poggle the Lesser"],
+    "Bounty Hunters": ["Bossk", "Cad Bane", "Boushh (Leia Organa)", "The Mandalorian", "Boba Fett"],
+    "Nightsister": ["Mother Talzin", "Merrin", "Asajj Ventress", "Old Daka", "Nightsister Zombie"],
+    "Ewoks": ["Chief Chirpa", "Princess Kneesaa", "Ewok Elder", "Teebo", "Logray"],
+    "Phasma": ["Captain Phasma", "First Order TIE Pilot", "Kylo Ren", "First Order Executioner", "First Order SF TIE Pilot"]
+  },
   "never_touch": [],
-  "auto_main_count": 50,
   "fast_mod_speed": 15,
   "decent_mod_speed": 10,
   "minimum_speed_gain": 5,
