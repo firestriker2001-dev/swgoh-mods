@@ -6,7 +6,7 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 580 | first check |
+| 10+ | 577 | first check |
 | 15+ | 232 | first check |
 | 20+ | 74 | first check |
 | 25+ | 17 | first check |
@@ -20,13 +20,13 @@ Updated December 29, 2026. Equipped mods only: the game doesn't share your loose
 | +7 | 5-dot gold Health Diamond (+19 speed) | Wampa | The Armorer | ⭐ SEE | 5-dot gold Health Diamond (+12 speed) |
 | +6 | 5-dot purple Speed Square (+19 speed) | Rey (Jedi Training) | Hermit Yoda | ⭐ JML | 6-dot gray Speed Square (+13 speed) |
 | +32 | 6-dot gray Crit Damage Arrow (speed arrow) | Bo-Katan Kryze | Second Sister | Inquisition | none, use a spare |
-| +16 | 5-dot blue Defense Triangle (+16 speed) | Kelleran Beq | The Mandalorian | Bounty Hunters | none, use a spare |
 | +15 | 5-dot blue Health Arrow (speed arrow) | 50R-T | Darth Traya | Sith | 5-dot gold Health Arrow (+15 speed) |
 | +15 | 5-dot purple Speed Cross (+15 speed) | Rey (Jedi Training) | Fifth Brother | Inquisition | none, use a spare |
 | +15 | 5-dot gold Crit Chance Circle (+15 speed) | Crosshair (Scarred) | Dark Trooper | Imp Troopers | none, use a spare |
 | +15 | 5-dot gold Speed Diamond (+15 speed) | First Order Officer | Ewok Elder | Ewoks | none, use a spare |
-| +11 | 5-dot gold Crit Chance Cross (+15 speed) | IG-88 | ARC Trooper | 501st | 5-dot green Crit Chance Cross (+4 speed) |
+| +12 | 5-dot blue Defense Triangle (+16 speed) | Kelleran Beq | First Order SF TIE Pilot | Phasma | 5-dot blue Crit Chance Triangle (+4 speed) |
 | +11 | 5-dot gold Health Triangle (+16 speed) | Bo-Katan Kryze | Dark Trooper | Imp Troopers | 5-dot gray Health Triangle (+5 speed) |
+| +10 | 5-dot gold Potency Triangle (+15 speed) | Count Dooku | B2 Super Battle Droid | Grievous | 5-dot blue Potency Triangle (+5 speed) |
 
 ## Bigger upgrades for top squads
 
@@ -47,7 +47,6 @@ These gain 10+ speed but come from your other squads, so that team gets slower. 
 | Dark Trooper | Imp Troopers | Empty: Circle |
 | Fifth Brother | Inquisition | Empty: Cross |
 | Second Sister | Inquisition | Empty: Arrow |
-| The Mandalorian | Bounty Hunters | Empty: Triangle |
 | Ewok Elder | Ewoks | Empty: Diamond |
 | First Order Executioner | Phasma | Set bonus incomplete: 3 Health, 3 Crit Chance |
 | First Order SF TIE Pilot | Phasma | Set bonus incomplete: 3 Crit Damage, 3 Crit Chance |
@@ -61,7 +60,7 @@ These gain 10+ speed but come from your other squads, so that team gets slower. 
 | R2-D2 | ⭐ Leia | Circle | Protection | Health | 5-dot gold Potency Circle (+14 speed) from Rey (Jedi Training) |
 | Baze Malbus | ⭐ Leia | Triangle | Critical Damage | Protection or Health | 5-dot blue Health Triangle (+11 speed) from Paz Vizsla |
 | Baze Malbus | ⭐ Leia | Cross | Tenacity | Protection | 5-dot gold Health Cross (+10 speed) from Disguised Clone Trooper |
-| Obi-Wan Kenobi (Old Ben) | ⭐ Leia | Triangle | Critical Chance | Protection | 5-dot gold Potency Triangle (+15 speed) from Count Dooku |
+| Obi-Wan Kenobi (Old Ben) | ⭐ Leia | Triangle | Critical Chance | Protection | 5-dot gold Potency Triangle (+13 speed) from Rey (Jedi Training) |
 | Hermit Yoda | ⭐ JML | Triangle | Health | Protection or Defense | 5-dot gold Health Triangle (+9 speed) from L3-37 |
 | First Order Stormtrooper | ⭐ First Order | Cross | Offense | Protection | no close match equipped, check your spares |
 | Kylo Ren (Unmasked) | ⭐ First Order | Triangle | Critical Damage | Health | no close match equipped, check your spares |
@@ -129,7 +128,7 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Inquisition | 67 | Second Sister (+34) |
 | Phoenix | 86 | Sabine Wren (+58) |
 | Geo | 97 | Geonosian Soldier (+79) |
-| Bounty Hunters | 89 | Boushh (Leia Organa) (+66) |
+| Bounty Hunters | 93 | Boushh (Leia Organa) (+66) |
 | Nightsister | 82 | Merrin (+74) |
 | Ewoks | 79 | Logray (+63) |
 | Phasma | 84 | First Order TIE Pilot (+74) |
@@ -146,7 +145,7 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Holding characters with empty slots
 
-103 empty slots on 66 characters. Fill them with gold mods your squads don't need, starting at the top. Listed by relic, then gear.
+107 empty slots on 67 characters. Fill them with gold mods your squads don't need, starting at the top. Listed by relic, then gear.
 
 | Character | Level | Empty slots |
 |---|---|---|
@@ -154,6 +153,7 @@ Replace these when you can. Some tanks and special builds are fine without speed
 | Rebel Officer Leia Organa | Relic 6 | Diamond, Triangle |
 | Captain Han Solo | Relic 5 | Circle |
 | Director Krennic | Relic 4 | Arrow |
+| IG-88 | Relic 4 | Arrow, Diamond, Circle, Cross |
 | Admiral Ackbar | Relic 3 | Arrow |
 | Carth Onasi | Relic 1 | Square |
 | Cara Dune | Gear 13 | Triangle, Cross |
@@ -164,6 +164,5 @@ Replace these when you can. Some tanks and special builds are fine without speed
 | Saw Gerrera | Gear 13 | Cross |
 | Coruscant Underworld Police | Gear 12 | Arrow |
 | Death Trooper | Gear 12 | Arrow |
-| Jawa | Gear 12 | Diamond |
 
 **Slow on purpose, so never told to add speed:** Baze Malbus; Droideka; Kylo Ren (Unmasked)
