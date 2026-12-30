@@ -65,15 +65,15 @@ Nothing this week.
 | The Armorer | ⭐ SEE | Triangle | Offense | Protection | no close match equipped, check your spares |
 | The Armorer | ⭐ SEE | Circle | Health | Protection | no close match equipped, check your spares |
 | The Armorer | ⭐ SEE | Cross | Health | Protection | no close match equipped, check your spares |
+| Droideka | Grievous | Cross | Defense | Offense | 5-dot E Offense Cross (+5 speed) from Ki-Adi-Mundi |
 | Han Solo | Commander Luke | Cross | Tenacity | Offense | 5-dot A Crit Damage Cross (+9 speed) from Snowtrooper |
 | Darth Maul | Dark Mandos | Cross | Defense | Offense | 5-dot A Crit Chance Cross (+10 speed) from Young Lando Calrissian |
 | Gungan Phalanx | Gungans | Triangle | Health | Protection | 5-dot A Health Triangle (+8 speed) from Temple Guard |
 | Gungan Phalanx | Gungans | Circle | Health | Protection | 5-dot A Health Circle (+11 speed) from Vel Sartha |
 | Seventh Sister | Inquisition | Triangle | Defense | Protection | 5-dot A Speed Triangle (+9 speed) from Hunter (Mercenary) |
 | Eighth Brother | Inquisition | Triangle | Defense | Critical Damage | 5-dot C Crit Chance Triangle (+5 speed) from Snowtrooper |
+| Second Sister | Inquisition | Triangle | Offense | Critical Damage | 5-dot E Offense Triangle (+5 speed) from The Ronin |
 | Ezra Bridger | Phoenix | Circle | Health | Protection | 5-dot A Offense Circle (+9 speed) from Depa Billaba |
-| Sabine Wren | Phoenix | Triangle | Protection | Critical Damage | 5-dot C Crit Damage Triangle (+6 speed) from Lando Calrissian |
-| Sabine Wren | Phoenix | Cross | Defense | Potency | 6-dot E Crit Damage Cross (+14 speed) from IG-88 |
 
 ...and 74 more, shown as you fix these.
 
@@ -133,23 +133,22 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Empty slots, by set to look for
 
-66 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
-
-### Cross (16)
-
-- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency); Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection); Captain Silvo (potency); Morgan Elsbeth (protection); Resistance Hero Finn (offense); URoRRuR'R'R (protection); Disguised Clone Trooper (protection) ✓; Omega (Fugitive) (protection); Zorii Bliss (protection or offense)
-- **Offense** (1): Ki-Adi-Mundi (offense) ✓
-- **Health** (1): RC-1262 "Scorch" (protection) ✓
+63 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
 
 ### Arrow (16)
 
-- **Health** (15): Snowtrooper Commander (protection or speed) ✓; 50R-T (speed) ✓; General Syndulla (speed) ✓; Great Mothers (speed) ✓; Rose Tico (speed); CX-2 (speed) ✓; Captain Enoch (speed) ✓; Captain Silvo (speed) ✓; Morgan Elsbeth (speed) ✓; Resistance Hero Finn (speed) ✓; URoRRuR'R'R (speed) ✓; Disguised Clone Trooper (speed) ✓; Omega (Fugitive) (speed) ✓; Zorii Bliss (speed) ✓; RC-1262 "Scorch" (protection) ✓
+- **Health** (15): Snowtrooper Commander (protection or speed) ✓; 50R-T (speed); General Syndulla (speed) ✓; Great Mothers (speed) ✓; Rose Tico (speed); CX-2 (speed) ✓; Captain Enoch (speed) ✓; Captain Silvo (speed) ✓; Morgan Elsbeth (speed) ✓; Resistance Hero Finn (speed) ✓; URoRRuR'R'R (speed) ✓; Disguised Clone Trooper (speed) ✓; Omega (Fugitive) (speed) ✓; Zorii Bliss (speed) ✓; RC-1262 "Scorch" (protection) ✓
 - **Speed** (1): Yoda & Chewie (speed) ✓
 
-### Triangle (12)
+### Cross (15)
+
+- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency); Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection); Captain Silvo (potency); Morgan Elsbeth (protection); Resistance Hero Finn (offense); URoRRuR'R'R (protection); Disguised Clone Trooper (protection) ✓; Omega (Fugitive) (protection); Zorii Bliss (protection or offense)
+- **Health** (1): RC-1262 "Scorch" (protection) ✓
+
+### Triangle (11)
 
 - **Speed** (7): Snowtrooper Commander (protection) ✓; General Syndulla (health); Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; Captain Silvo (health); Disguised Clone Trooper (offense) ✓; Zorii Bliss (critical damage or offense)
-- **Health** (5): 50R-T (health) ✓; Captain Enoch (health or protection) ✓; Morgan Elsbeth (protection) ✓; Omega (Fugitive) (protection) ✓; RC-1262 "Scorch" (protection) ✓
+- **Health** (4): Captain Enoch (health or protection) ✓; Morgan Elsbeth (protection) ✓; Omega (Fugitive) (protection) ✓; RC-1262 "Scorch" (protection) ✓
 
 ### Diamond (10)
 
@@ -160,9 +159,9 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 - **Health** (7): Saw Gerrera ✓; Snowtrooper Commander ✓; General Syndulla ✓; Great Mothers ✓; CX-2 ✓; Captain Silvo ✓; Disguised Clone Trooper ✓
 
-### Circle (5)
+### Circle (4)
 
-- **Speed** (5): Snowtrooper Commander (protection) ✓; CX-2 (health); Morgan Elsbeth (protection); URoRRuR'R'R (protection); Disguised Clone Trooper (protection) ✓
+- **Speed** (4): Snowtrooper Commander (protection) ✓; CX-2 (health); URoRRuR'R'R (protection); Disguised Clone Trooper (protection) ✓
 
 ## Holding characters wearing the wrong sets
 
