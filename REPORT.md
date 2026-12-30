@@ -6,7 +6,7 @@ Updated December 30, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 593 | +38 |
+| 10+ | 594 | +39 |
 | 15+ | 233 | +17 |
 | 20+ | 74 | +4 |
 | 25+ | 17 | +0 |
@@ -133,12 +133,7 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Empty slots, by set to look for
 
-68 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, or from your own picks in also_fine_sets, strongest characters first. ✓ means it completes a set bonus.
-
-### Cross (16)
-
-- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection) ✓; Captain Silvo (potency) ✓; Disguised Clone Trooper (protection) ✓; Morgan Elsbeth (protection) ✓; Resistance Hero Finn (offense) ✓; URoRRuR'R'R (protection) ✓; Zorii Bliss (protection or offense) ✓; Omega (Fugitive) (protection) ✓
-- **Health** (2): Barriss Offee (health) ✓; RC-1262 "Scorch" (protection) ✓
+63 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, or from your own picks in also_fine_sets, strongest characters first. ✓ means it completes a set bonus.
 
 ### Arrow (16)
 
@@ -147,26 +142,29 @@ Replace these when you can. Some tanks and special builds are fine without speed
 - **Offense** (1): 50R-T (speed) ✓
 - **Crit Chance** (1): Rose Tico (speed) ✓
 
-### Diamond (11)
+### Cross (15)
 
-- **Speed** (8): Snowtrooper Commander ✓; Great Mothers ✓; Yoda & Chewie ✓; CX-2; Disguised Clone Trooper ✓; Resistance Hero Finn ✓; URoRRuR'R'R ✓; Zorii Bliss ✓
-- **Health** (3): Saw Gerrera ✓; Vandor Chewbacca ✓; RC-1262 "Scorch" ✓
+- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection) ✓; Captain Silvo (potency) ✓; Disguised Clone Trooper (protection) ✓; Morgan Elsbeth (protection) ✓; Resistance Hero Finn (offense) ✓; URoRRuR'R'R (protection) ✓; Zorii Bliss (protection or offense) ✓; Omega (Fugitive) (protection) ✓
+- **Health** (1): RC-1262 "Scorch" (protection) ✓
 
 ### Triangle (11)
 
 - **Speed** (10): Snowtrooper Commander (protection) ✓; General Syndulla (health) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; Captain Enoch (health or protection) ✓; Captain Silvo (health) ✓; Disguised Clone Trooper (offense) ✓; Morgan Elsbeth (protection) ✓; Zorii Bliss (critical damage or offense) ✓; Omega (Fugitive) (protection) ✓
 - **Health** (1): RC-1262 "Scorch" (protection) ✓
 
-### Square (8)
+### Diamond (10)
 
-- **Health** (6): Garazeb "Zeb" Orrelios ✓; Saw Gerrera ✓; Snowtrooper Commander ✓; Great Mothers ✓; CX-2 ✓; Disguised Clone Trooper ✓
+- **Speed** (8): Snowtrooper Commander ✓; Great Mothers ✓; Yoda & Chewie ✓; CX-2; Disguised Clone Trooper ✓; Resistance Hero Finn ✓; URoRRuR'R'R ✓; Zorii Bliss ✓
+- **Health** (2): Saw Gerrera ✓; RC-1262 "Scorch" ✓
+
+### Square (7)
+
+- **Health** (5): Saw Gerrera ✓; Snowtrooper Commander ✓; Great Mothers ✓; CX-2 ✓; Disguised Clone Trooper ✓
 - **Speed** (2): General Syndulla ✓; Captain Silvo ✓
 
-### Circle (6)
+### Circle (4)
 
 - **Speed** (4): Snowtrooper Commander (protection) ✓; CX-2 (health); Disguised Clone Trooper (protection) ✓; URoRRuR'R'R (protection) ✓
-- **Crit Damage** (1): Death Trooper (protection) ✓
-- **Health** (1): Plo Koon (health) ✓
 
 ## Holding characters wearing the wrong sets
 
