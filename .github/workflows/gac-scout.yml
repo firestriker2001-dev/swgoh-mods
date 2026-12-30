@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # newest files, even if this run had to wait
 
       - name: Start Comlink (read-only game data, no game login)
         run: >
