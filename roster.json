@@ -477,9 +477,9 @@
  {
   "id": "LUKESTARKILLER",
   "name": "Starkiller (Luke Concept)",
-  "gear": 1,
+  "gear": 5,
   "relic": 0,
-  "level": 1,
+  "level": 55,
   "mods": [],
   "wants": {
    "sets": {
@@ -696,9 +696,9 @@
  {
   "id": "THERONIN",
   "name": "The Ronin",
-  "gear": 1,
+  "gear": 7,
   "relic": 0,
-  "level": 1,
+  "level": 55,
   "mods": [],
   "wants": {
    "sets": {
@@ -3056,7 +3056,7 @@
   "name": "Ki-Adi-Mundi",
   "gear": 6,
   "relic": 0,
-  "level": 1,
+  "level": 85,
   "mods": [],
   "wants": {
    "sets": {
@@ -4031,7 +4031,7 @@
   "name": "Mercenary Guard Droid (B1)",
   "gear": 1,
   "relic": 0,
-  "level": 1,
+  "level": 55,
   "mods": [],
   "wants": {
    "sets": {
@@ -7011,9 +7011,9 @@
  {
   "id": "YODADSV",
   "name": "Yoda (Dark Side Vision)",
-  "gear": 1,
+  "gear": 8,
   "relic": 0,
-  "level": 4,
+  "level": 50,
   "mods": [],
   "wants": {
    "sets": {
@@ -8994,7 +8994,7 @@
  {
   "id": "APPO",
   "name": "CC-1119 \"Appo\"",
-  "gear": 7,
+  "gear": 8,
   "relic": 0,
   "level": 85,
   "mods": [
@@ -10992,9 +10992,9 @@
  {
   "id": "JAXXON",
   "name": "Jaxxon",
-  "gear": 1,
+  "gear": 4,
   "relic": 0,
-  "level": 1,
+  "level": 50,
   "mods": [],
   "wants": {
    "sets": {
@@ -16774,7 +16774,7 @@
   "name": "Mara Jade Skywalker",
   "gear": 4,
   "relic": 0,
-  "level": 17,
+  "level": 55,
   "mods": [],
   "wants": {
    "sets": {
@@ -19680,9 +19680,9 @@
  {
   "id": "ADELPHIRANGER",
   "name": "Adelphi Ranger",
-  "gear": 3,
+  "gear": 6,
   "relic": 0,
-  "level": 11,
+  "level": 50,
   "mods": [],
   "wants": {
    "sets": {
@@ -19709,9 +19709,9 @@
  {
   "id": "STORMTROOPERCONCEPT",
   "name": "Stormtrooper (Concept)",
-  "gear": 1,
+  "gear": 8,
   "relic": 0,
-  "level": 1,
+  "level": 55,
   "mods": [],
   "wants": {
    "sets": {
