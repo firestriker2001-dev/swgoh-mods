@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30 10:49 UTC",
+ "date": "2026-12-30 23:37 UTC",
  "you": {
   "characters": [
    {
@@ -573,6 +573,16 @@
     "ultimate": false
    },
    {
+    "name": "Han Solo",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 6,
+    "mods": 6,
+    "mod_speed": 87,
+    "ultimate": false
+   },
+   {
     "name": "Darth Talon",
     "stars": 7,
     "level": 85,
@@ -600,16 +610,6 @@
     "relic": 6,
     "mods": 6,
     "mod_speed": 76,
-    "ultimate": false
-   },
-   {
-    "name": "Han Solo",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 6,
-    "mods": 6,
-    "mod_speed": 75,
     "ultimate": false
    },
    {
@@ -733,6 +733,16 @@
     "ultimate": false
    },
    {
+    "name": "Wampa",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 89,
+    "ultimate": false
+   },
+   {
     "name": "Cad Bane",
     "stars": 7,
     "level": 85,
@@ -853,16 +863,6 @@
     "ultimate": false
    },
    {
-    "name": "Wampa",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 5,
-    "mods": 6,
-    "mod_speed": 71,
-    "ultimate": false
-   },
-   {
     "name": "Captain Han Solo",
     "stars": 7,
     "level": 85,
@@ -943,6 +943,16 @@
     "ultimate": false
    },
    {
+    "name": "Veteran Smuggler Chewbacca",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 56,
+    "ultimate": false
+   },
+   {
     "name": "Mon Mothma",
     "stars": 7,
     "level": 85,
@@ -953,16 +963,6 @@
     "ultimate": false
    },
    {
-    "name": "Veteran Smuggler Chewbacca",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 5,
-    "mods": 6,
-    "mod_speed": 52,
-    "ultimate": false
-   },
-   {
     "name": "CC-2224 \"Cody\"",
     "stars": 7,
     "level": 85,
@@ -970,6 +970,16 @@
     "relic": 5,
     "mods": 6,
     "mod_speed": 51,
+    "ultimate": false
+   },
+   {
+    "name": "Sith Empire Trooper",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 4,
+    "mods": 6,
+    "mod_speed": 112,
     "ultimate": false
    },
    {
@@ -1080,16 +1090,6 @@
     "relic": 4,
     "mods": 6,
     "mod_speed": 63,
-    "ultimate": false
-   },
-   {
-    "name": "Sith Empire Trooper",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 3,
-    "mods": 6,
-    "mod_speed": 112,
     "ultimate": false
    },
    {
@@ -1273,16 +1273,6 @@
     "ultimate": false
    },
    {
-    "name": "Garazeb \"Zeb\" Orrelios",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 2,
-    "mods": 6,
-    "mod_speed": 87,
-    "ultimate": false
-   },
-   {
     "name": "Ezra Bridger",
     "stars": 7,
     "level": 85,
@@ -1300,6 +1290,16 @@
     "relic": 2,
     "mods": 6,
     "mod_speed": 84,
+    "ultimate": false
+   },
+   {
+    "name": "Garazeb \"Zeb\" Orrelios",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 2,
+    "mods": 6,
+    "mod_speed": 83,
     "ultimate": false
    },
    {
@@ -1403,16 +1403,6 @@
     "ultimate": false
    },
    {
-    "name": "Barriss Offee",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 2,
-    "mods": 6,
-    "mod_speed": 69,
-    "ultimate": false
-   },
-   {
     "name": "Ewok Scout",
     "stars": 7,
     "level": 85,
@@ -1440,6 +1430,16 @@
     "relic": 2,
     "mods": 6,
     "mod_speed": 66,
+    "ultimate": false
+   },
+   {
+    "name": "Barriss Offee",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 2,
+    "mods": 6,
+    "mod_speed": 65,
     "ultimate": false
    },
    {
@@ -1523,6 +1523,16 @@
     "ultimate": false
    },
    {
+    "name": "Eighth Brother",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 6,
+    "mod_speed": 67,
+    "ultimate": false
+   },
+   {
     "name": "Kelleran Beq",
     "stars": 7,
     "level": 85,
@@ -1540,16 +1550,6 @@
     "relic": 1,
     "mods": 6,
     "mod_speed": 64,
-    "ultimate": false
-   },
-   {
-    "name": "Eighth Brother",
-    "stars": 7,
-    "level": 85,
-    "gear": 13,
-    "relic": 1,
-    "mods": 6,
-    "mod_speed": 63,
     "ultimate": false
    },
    {
@@ -1763,16 +1763,6 @@
     "ultimate": false
    },
    {
-    "name": "Death Trooper",
-    "stars": 7,
-    "level": 85,
-    "gear": 12,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 75,
-    "ultimate": false
-   },
-   {
     "name": "Finn",
     "stars": 7,
     "level": 85,
@@ -1820,6 +1810,16 @@
     "relic": 0,
     "mods": 6,
     "mod_speed": 71,
+    "ultimate": false
+   },
+   {
+    "name": "Greedo",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 70,
     "ultimate": false
    },
    {
@@ -1893,17 +1893,7 @@
     "ultimate": false
    },
    {
-    "name": "Greedo",
-    "stars": 7,
-    "level": 85,
-    "gear": 12,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 64,
-    "ultimate": false
-   },
-   {
-    "name": "Plo Koon",
+    "name": "Death Trooper",
     "stars": 7,
     "level": 85,
     "gear": 12,
@@ -1980,6 +1970,16 @@
     "relic": 0,
     "mods": 6,
     "mod_speed": 59,
+    "ultimate": false
+   },
+   {
+    "name": "Plo Koon",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 58,
     "ultimate": false
    },
    {
@@ -2103,6 +2103,16 @@
     "ultimate": false
    },
    {
+    "name": "Tusken Shaman",
+    "stars": 7,
+    "level": 85,
+    "gear": 10,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 62,
+    "ultimate": false
+   },
+   {
     "name": "Mob Enforcer",
     "stars": 7,
     "level": 85,
@@ -2124,16 +2134,6 @@
    },
    {
     "name": "Jawa Scavenger",
-    "stars": 7,
-    "level": 85,
-    "gear": 10,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 57,
-    "ultimate": false
-   },
-   {
-    "name": "Tusken Shaman",
     "stars": 7,
     "level": 85,
     "gear": 10,
@@ -2193,16 +2193,6 @@
     "ultimate": false
    },
    {
-    "name": "Vandor Chewbacca",
-    "stars": 4,
-    "level": 85,
-    "gear": 9,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 74,
-    "ultimate": false
-   },
-   {
     "name": "Colonel Ward",
     "stars": 3,
     "level": 85,
@@ -2235,6 +2225,16 @@
    {
     "name": "Omega",
     "stars": 7,
+    "level": 85,
+    "gear": 9,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 69,
+    "ultimate": false
+   },
+   {
+    "name": "Vandor Chewbacca",
+    "stars": 4,
     "level": 85,
     "gear": 9,
     "relic": 0,
@@ -2303,6 +2303,16 @@
     "ultimate": false
    },
    {
+    "name": "Hunter",
+    "stars": 7,
+    "level": 85,
+    "gear": 9,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 59,
+    "ultimate": false
+   },
+   {
     "name": "Nightsister Initiate",
     "stars": 7,
     "level": 85,
@@ -2340,16 +2350,6 @@
     "relic": 0,
     "mods": 6,
     "mod_speed": 57,
-    "ultimate": false
-   },
-   {
-    "name": "Hunter",
-    "stars": 7,
-    "level": 85,
-    "gear": 9,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 54,
     "ultimate": false
    },
    {
@@ -2733,6 +2733,16 @@
     "ultimate": false
    },
    {
+    "name": "Enfys Nest",
+    "stars": 6,
+    "level": 85,
+    "gear": 7,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 70,
+    "ultimate": false
+   },
+   {
     "name": "Quiggold",
     "stars": 4,
     "level": 85,
@@ -2790,16 +2800,6 @@
     "relic": 0,
     "mods": 6,
     "mod_speed": 65,
-    "ultimate": false
-   },
-   {
-    "name": "Enfys Nest",
-    "stars": 6,
-    "level": 85,
-    "gear": 7,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 64,
     "ultimate": false
    },
    {
@@ -2983,6 +2983,16 @@
     "ultimate": false
    },
    {
+    "name": "Ki-Adi-Mundi",
+    "stars": 4,
+    "level": 85,
+    "gear": 6,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 45,
+    "ultimate": false
+   },
+   {
     "name": "Batcher",
     "stars": 7,
     "level": 85,
@@ -2990,16 +3000,6 @@
     "relic": 0,
     "mods": 6,
     "mod_speed": 42,
-    "ultimate": false
-   },
-   {
-    "name": "Ki-Adi-Mundi",
-    "stars": 4,
-    "level": 85,
-    "gear": 6,
-    "relic": 0,
-    "mods": 6,
-    "mod_speed": 40,
     "ultimate": false
    },
    {
@@ -3426,5 +3426,2300 @@
    }
   ]
  },
- "opponent": null
+ "opponent": {
+  "characters": [
+   {
+    "name": "Emperor Palpatine",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 7,
+    "mods": 6,
+    "mod_speed": 44,
+    "ultimate": false
+   },
+   {
+    "name": "Kylo Ren (Unmasked)",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 7,
+    "mods": 6,
+    "mod_speed": 31,
+    "ultimate": false
+   },
+   {
+    "name": "Kylo Ren",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 7,
+    "mods": 6,
+    "mod_speed": 8,
+    "ultimate": false
+   },
+   {
+    "name": "Master Qui-Gon",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 6,
+    "mods": 6,
+    "mod_speed": 34,
+    "ultimate": false
+   },
+   {
+    "name": "Tech",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 6,
+    "mods": 6,
+    "mod_speed": 7,
+    "ultimate": false
+   },
+   {
+    "name": "Count Dooku",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 6,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Starkiller",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 108,
+    "ultimate": false
+   },
+   {
+    "name": "Mara Jade, The Emperor's Hand",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 86,
+    "ultimate": false
+   },
+   {
+    "name": "Kyle Katarn",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 65,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Vader",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 58,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Talon",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 56,
+    "ultimate": false
+   },
+   {
+    "name": "General Hux",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 47,
+    "ultimate": false
+   },
+   {
+    "name": "Sith Trooper",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 47,
+    "ultimate": false
+   },
+   {
+    "name": "First Order TIE Pilot",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 20,
+    "ultimate": false
+   },
+   {
+    "name": "Dash Rendar",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 5,
+    "mod_speed": 12,
+    "ultimate": false
+   },
+   {
+    "name": "First Order Officer",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 5,
+    "mod_speed": 8,
+    "ultimate": false
+   },
+   {
+    "name": "Boba Fett",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 5,
+    "mod_speed": 7,
+    "ultimate": false
+   },
+   {
+    "name": "Bossk",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 6,
+    "mod_speed": 7,
+    "ultimate": false
+   },
+   {
+    "name": "First Order Executioner",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 1,
+    "mod_speed": 4,
+    "ultimate": false
+   },
+   {
+    "name": "Cad Bane",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Phasma",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "First Order SF TIE Pilot",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "First Order Stormtrooper",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "IG-100 MagnaGuard",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Princess Kneesaa",
+    "stars": 6,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Veteran Smuggler Han Solo",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Wrecker",
+    "stars": 6,
+    "level": 85,
+    "gear": 13,
+    "relic": 5,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Rex",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 4,
+    "mods": 5,
+    "mod_speed": 19,
+    "ultimate": false
+   },
+   {
+    "name": "Padmé Amidala",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 6,
+    "mod_speed": 71,
+    "ultimate": false
+   },
+   {
+    "name": "General Grievous",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 5,
+    "mod_speed": 48,
+    "ultimate": false
+   },
+   {
+    "name": "Finn",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Hunter",
+    "stars": 6,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Padawan Obi-Wan",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 2,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Poe Dameron",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Rey (Scavenger)",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Veteran Smuggler Chewbacca",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 3,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jedi Knight Anakin",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 2,
+    "mods": 6,
+    "mod_speed": 15,
+    "ultimate": false
+   },
+   {
+    "name": "ARC Trooper",
+    "stars": 4,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Boss Nass",
+    "stars": 4,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Echo",
+    "stars": 4,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jango Fett",
+    "stars": 4,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Threepio & Chewie",
+    "stars": 6,
+    "level": 85,
+    "gear": 13,
+    "relic": 1,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ezra Bridger",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 3,
+    "ultimate": false
+   },
+   {
+    "name": "Mace Windu",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 5,
+    "mod_speed": 1,
+    "ultimate": false
+   },
+   {
+    "name": "Admiral Ackbar",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ahsoka Tano (Snips)",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "B1 Battle Droid",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Cara Dune",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Chewbacca",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Chopper",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 5,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Commander Luke Skywalker",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Dengar",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Eighth Brother",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Embo",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Fennec Shand",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Fifth Brother",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Grand Master Yoda",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Greef Karga",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Hera Syndulla",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "IG-11",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "IG-88",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Kelleran Beq",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Kuiil",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Luke Skywalker (Farmboy)",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ninth Sister",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Obi-Wan Kenobi (Old Ben)",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Princess Leia",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "R2-D2",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Sabine Wren",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Scout Trooper",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Second Sister",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Seventh Sister",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Shaak Ti",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Stormtrooper Han",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "The Mandalorian",
+    "stars": 7,
+    "level": 85,
+    "gear": 13,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Geonosian Spy",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 4,
+    "mod_speed": 1,
+    "ultimate": false
+   },
+   {
+    "name": "Asajj Ventress (Dark Disciple)",
+    "stars": 3,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Enoch",
+    "stars": 4,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Vader (Duel's End)",
+    "stars": 4,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "General Kenobi",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Geonosian Soldier",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Grand Moff Tarkin",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "IG-90",
+    "stars": 3,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Inquisitor Barriss",
+    "stars": 3,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Night Trooper",
+    "stars": 4,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Poggle the Lesser",
+    "stars": 7,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 5,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Stormtrooper Luke",
+    "stars": 3,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Yoda & Chewie",
+    "stars": 3,
+    "level": 85,
+    "gear": 12,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Plo Koon",
+    "stars": 7,
+    "level": 85,
+    "gear": 11,
+    "relic": 0,
+    "mods": 3,
+    "mod_speed": 25,
+    "ultimate": false
+   },
+   {
+    "name": "Geonosian Brood Alpha",
+    "stars": 7,
+    "level": 85,
+    "gear": 11,
+    "relic": 0,
+    "mods": 5,
+    "mod_speed": 4,
+    "ultimate": false
+   },
+   {
+    "name": "Grand Admiral Thrawn",
+    "stars": 7,
+    "level": 85,
+    "gear": 11,
+    "relic": 0,
+    "mods": 4,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Nihilus",
+    "stars": 7,
+    "level": 85,
+    "gear": 9,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Asajj Ventress",
+    "stars": 7,
+    "level": 85,
+    "gear": 8,
+    "relic": 0,
+    "mods": 5,
+    "mod_speed": 3,
+    "ultimate": false
+   },
+   {
+    "name": "Bastila Shan",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Baze Malbus",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Biggs Darklighter",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "CC-2224 \"Cody\"",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "CT-21-0408 \"Echo\"",
+    "stars": 7,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "CT-5555 \"Fives\"",
+    "stars": 7,
+    "level": 85,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "CT-7567 \"Rex\"",
+    "stars": 7,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Cassian Andor",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Chirrut Îmwe",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Clone Sergeant - Phase I",
+    "stars": 7,
+    "level": 85,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Dark Trooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Maul",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Darth Sidious",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Death Trooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Edrio Two Tubes",
+    "stars": 3,
+    "level": 53,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Garazeb \"Zeb\" Orrelios",
+    "stars": 7,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "General Draven",
+    "stars": 3,
+    "level": 57,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "General Merrick",
+    "stars": 3,
+    "level": 53,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "General Veers",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Greedo",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Hoth Rebel Scout",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Hoth Rebel Soldier",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jyn Erso",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "K-2SO",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Kanan Jarrus",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Lando Calrissian",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Moff Gideon",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Moroff",
+    "stars": 3,
+    "level": 61,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Mother Talzin",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Nightsister Spirit",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Old Daka",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Qui-Gon Jinn",
+    "stars": 7,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Resistance Pilot",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Resistance Trooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Royal Guard",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Shoretrooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Snowtrooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Stormtrooper",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "TIE Fighter Pilot",
+    "stars": 7,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Talia",
+    "stars": 6,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Teebo",
+    "stars": 7,
+    "level": 85,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Wedge Antilles",
+    "stars": 5,
+    "level": 80,
+    "gear": 8,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Nute Gunray",
+    "stars": 7,
+    "level": 85,
+    "gear": 7,
+    "relic": 0,
+    "mods": 6,
+    "mod_speed": 25,
+    "ultimate": false
+   },
+   {
+    "name": "4-LOM",
+    "stars": 3,
+    "level": 50,
+    "gear": 7,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Chief Chirpa",
+    "stars": 4,
+    "level": 50,
+    "gear": 7,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Vandor Chewbacca",
+    "stars": 4,
+    "level": 70,
+    "gear": 7,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Zuckuss",
+    "stars": 3,
+    "level": 50,
+    "gear": 7,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "B2 Super Battle Droid",
+    "stars": 6,
+    "level": 77,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Cinta Kaz",
+    "stars": 3,
+    "level": 35,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Dedra Meero",
+    "stars": 3,
+    "level": 35,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ewok Elder",
+    "stars": 7,
+    "level": 50,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ewok Scout",
+    "stars": 6,
+    "level": 50,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Major Partagaz",
+    "stars": 3,
+    "level": 35,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Paploo",
+    "stars": 7,
+    "level": 50,
+    "gear": 6,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Kleya Marki",
+    "stars": 4,
+    "level": 18,
+    "gear": 4,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Vel Sartha",
+    "stars": 4,
+    "level": 25,
+    "gear": 4,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "R5-D4",
+    "stars": 3,
+    "level": 5,
+    "gear": 2,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Aayla Secura",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Adelphi Ranger",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ahsoka Tano (Fulcrum)",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Aurra Sing",
+    "stars": 5,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "BB-8",
+    "stars": 7,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Barriss Offee",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Batcher",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Bistan",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Bo-Katan Kryze",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Boushh (Leia Organa)",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "CC-1119 \"Appo\"",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Cal Kestis",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Carson Teva",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Han Solo",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Captain Ithano",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Clone Wars Chewbacca",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Coruscant Underworld Police",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Crosshair (Scarred)",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Dathcha",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Death Trooper (Peridea)",
+    "stars": 5,
+    "level": 85,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Droideka",
+    "stars": 6,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Eeth Koth",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "HK-47",
+    "stars": 7,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "IG-86 Sentinel Droid",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ima-Gun Di",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jawa",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jedi Consular",
+    "stars": 6,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jedi Knight Guardian",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Jolee Bindo",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "KX Security Droid",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Kit Fisto",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Lobot",
+    "stars": 6,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Logray",
+    "stars": 6,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Luminara Unduli",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Magmatrooper",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Marrok",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Mercenary Guard Droid (B1)",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Mob Enforcer",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Mon Mothma",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Nightsister Acolyte",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Nightsister Initiate",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Nightsister Zombie",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Omega (Fugitive)",
+    "stars": 4,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Rey (Jedi Training)",
+    "stars": 7,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Savage Opress",
+    "stars": 7,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Scarif Rebel Pathfinder",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Sith Assassin",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Sith Empire Trooper",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Sun Fac",
+    "stars": 7,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Tarfful",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "The Mandalorian (Beskar Armor)",
+    "stars": 7,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Tusken Raider",
+    "stars": 7,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Tusken Shaman",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "URoRRuR'R'R",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Ugnaught",
+    "stars": 5,
+    "level": 10,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Visas Marr",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Wampa",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Wicket",
+    "stars": 4,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Zaalbar",
+    "stars": 2,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Zam Wesell",
+    "stars": 7,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   },
+   {
+    "name": "Zeb Orrelios (New Republic Pilot)",
+    "stars": 3,
+    "level": 1,
+    "gear": 1,
+    "relic": 0,
+    "mods": 0,
+    "mod_speed": 0,
+    "ultimate": false
+   }
+  ],
+  "ships": [
+   {
+    "name": "Ahsoka Tano's Jedi Starfighter",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Anakin's Eta-2 Starfighter",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Clone Sergeant's ARC-170",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Endurance",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "First Order TIE Fighter",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Hound's Tooth",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Kylo Ren's Command Shuttle",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Plo Koon's Jedi Starfighter",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Slave I",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "TIE Advanced x1",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "TIE Silencer",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Xanadu Blood",
+    "stars": 7,
+    "level": 85
+   },
+   {
+    "name": "Umbaran Starfighter",
+    "stars": 6,
+    "level": 85
+   },
+   {
+    "name": "Executrix",
+    "stars": 6,
+    "level": 80
+   },
+   {
+    "name": "Home One",
+    "stars": 6,
+    "level": 80
+   },
+   {
+    "name": "Finalizer",
+    "stars": 5,
+    "level": 85
+   },
+   {
+    "name": "Ghost",
+    "stars": 5,
+    "level": 85
+   },
+   {
+    "name": "Rex's ARC-170",
+    "stars": 5,
+    "level": 85
+   },
+   {
+    "name": "Biggs Darklighter's X-wing",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "IG-2000",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Imperial TIE Bomber",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Imperial TIE Fighter",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Phantom II",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Rebel Y-wing",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Vulture Droid",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "Wedge Antilles's X-wing",
+    "stars": 5,
+    "level": 80
+   },
+   {
+    "name": "BTL-B Y-wing Starfighter",
+    "stars": 4,
+    "level": 85
+   },
+   {
+    "name": "Marauder",
+    "stars": 4,
+    "level": 85
+   },
+   {
+    "name": "Geonosian Soldier's Starfighter",
+    "stars": 2,
+    "level": 1
+   },
+   {
+    "name": "Geonosian Spy's Starfighter",
+    "stars": 1,
+    "level": 1
+   },
+   {
+    "name": "Jedi Consular's Starfighter",
+    "stars": 1,
+    "level": 1
+   },
+   {
+    "name": "Resistance X-wing",
+    "stars": 1,
+    "level": 1
+   }
+  ],
+  "datacrons": [
+   {
+    "set": 38,
+    "abilities": [],
+    "targets": [],
+    "level": 0
+   },
+   {
+    "set": 38,
+    "abilities": [],
+    "targets": [],
+    "level": 0
+   },
+   {
+    "set": 38,
+    "abilities": [],
+    "targets": [],
+    "level": 0
+   }
+  ]
+ }
 }
