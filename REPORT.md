@@ -6,8 +6,8 @@ Updated December 30, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed bonus | Now | Change since last check |
 |---|---|---|
-| 10+ | 533 | -22 |
-| 15+ | 222 | +6 |
+| 10+ | 544 | -11 |
+| 15+ | 225 | +9 |
 | 20+ | 74 | +4 |
 | 25+ | 17 | +0 |
 
@@ -17,6 +17,7 @@ Updated December 30, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed gained | Move this mod | From | To | Squad | Old mod to hand back |
 |---|---|---|---|---|---|
+| +12 | 6-dot D Crit Damage Circle (+19 speed) | Death Trooper | Han Solo | Commander Luke | 5-dot A Crit Damage Circle (+7 speed) |
 | +10 | 5-dot A Crit Chance Circle (+15 speed) | Crosshair (Scarred) | Sabine Wren | Phoenix | 5-dot D Crit Chance Circle (+5 speed) |
 | +10 | 5-dot A Crit Damage Diamond (+15 speed) | Princess Leia | Sabine Wren | Phoenix | 5-dot C Crit Damage Diamond (+5 speed) |
 | +6 | 5-dot A Potency Square (+15 speed) | Count Dooku | B2 Super Battle Droid | Grievous | 5-dot A Potency Square (+9 speed) |
@@ -132,58 +133,56 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Empty slots, by set to look for
 
-223 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
+215 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, strongest characters first. ✓ means it completes a set bonus.
 
 ### Arrow (47)
 
-- **Speed** (15): Coruscant Underworld Police (speed) ✓; Admiral Raddus (speed) ✓; R5-D4 (speed) ✓; Snowtrooper Commander (protection or speed) ✓; Tech (speed) ✓; 50R-T (speed); Echo (speed) ✓; Major Partagaz (speed) ✓; Resistance Pilot (speed) ✓; Tusken Chieftain (speed); Yoda & Chewie (speed); Captain Enoch (speed) ✓; Dedra Meero (speed) ✓; URoRRuR'R'R (speed) ✓; Batcher (speed) ✓
-- **Health** (12): L3-37 (protection) ✓; Zam Wesell (speed) ✓; Grogu & Anzellans (speed) ✓; Ahsoka Tano (Fulcrum) (offense or speed); Jedi Knight Guardian (speed) ✓; Amilyn Holdo (speed or critical avoidance) ✓; Rose Tico (speed) ✓; Captain Silvo (speed) ✓; Cere Junda (protection) ✓; Disguised Clone Trooper (speed) ✓; Zorii Bliss (speed) ✓; RC-1262 "Scorch" (protection) ✓
-- **Crit Damage** (10): Dengar (speed) ✓; Death Trooper (speed) ✓; Snowtrooper (speed) ✓; Asajj Ventress (Dark Disciple) (speed); Kit Fisto (speed) ✓; Hoth Rebel Scout (speed) ✓; Hunter (speed) ✓; IG-86 Sentinel Droid (speed) ✓; Omega (speed) ✓; Death Trooper (Peridea) (speed)
-- **Offense** (4): Fennec Shand (speed or offense); Nightsister Initiate (speed) ✓; Crosshair (Scarred) (accuracy); Padawan Obi-Wan (speed) ✓
-- **Crit Chance** (4): Qi'ra (speed) ✓; Resistance Trooper (speed) ✓; Brutus (speed) ✓; Young Lando Calrissian (speed) ✓
+- **Health** (20): L3-37 (protection) ✓; Zam Wesell (speed) ✓; Grogu & Anzellans (speed) ✓; Ahsoka Tano (Fulcrum) (offense or speed); Colonel Ward (speed) ✓; Jedi Knight Guardian (speed) ✓; 50R-T (speed) ✓; Amilyn Holdo (speed or critical avoidance) ✓; Gamorrean Guard (speed) ✓; Pao (speed) ✓; Rose Tico (speed) ✓; Tusken Chieftain (speed) ✓; Cal Kestis (health) ✓; Captain Silvo (speed) ✓; Cere Junda (protection) ✓; Kleya Marki (speed) ✓; URoRRuR'R'R (speed) ✓; Disguised Clone Trooper (speed) ✓; Zorii Bliss (speed) ✓; RC-1262 "Scorch" (protection) ✓
+- **Speed** (11): Admiral Raddus (speed) ✓; R5-D4 (speed) ✓; Snowtrooper Commander (protection or speed) ✓; Tech (speed) ✓; Echo (speed) ✓; Major Partagaz (speed) ✓; Resistance Pilot (speed) ✓; Yoda & Chewie (speed); Captain Enoch (speed) ✓; Dedra Meero (speed) ✓; Batcher (speed) ✓
+- **Crit Damage** (7): Asajj Ventress (Dark Disciple) (speed); Kit Fisto (speed) ✓; Hoth Rebel Scout (speed) ✓; Hunter (speed) ✓; IG-86 Sentinel Droid (speed) ✓; Omega (speed) ✓; Death Trooper (Peridea) (speed)
+- **Crit Chance** (4): Resistance Trooper (speed) ✓; Brutus (speed) ✓; Young Lando Calrissian (speed) ✓; Marrok (speed) ✓
+- **Offense** (3): Nightsister Initiate (speed) ✓; Crosshair (Scarred) (accuracy); Padawan Obi-Wan (speed) ✓
 - **Potency** (2): Bistan (speed) ✓; Hunter (Mercenary) (speed) ✓
 
-### Cross (46)
+### Cross (44)
 
-- **Health** (21): Cara Dune (potency) ✓; L3-37 (protection) ✓; Luke Skywalker (Farmboy) (offense or protection); Saw Gerrera (health); Stormtrooper Han (protection); Eeth Koth (tenacity or protection) ✓; Hoth Rebel Soldier (protection or tenacity) ✓; Ima-Gun Di (protection or tenacity) ✓; Jedi Consular (health or tenacity); Jedi Knight Guardian (protection or health) ✓; Shoretrooper (protection); Great Mothers (health) ✓; Temple Guard (protection) ✓; Wrecker (protection) ✓; Wrecker (Mercenary) (protection) ✓; CC-1119 "Appo" (offense) ✓; Captain Enoch (health or protection) ✓; Darth Vader (Duel's End) (offense) ✓; Dedra Meero (health or offense) ✓; Kleya Marki (offense) ✓; Quiggold (protection)
-- **Speed** (12): Zam Wesell (offense); Grogu & Anzellans (health) ✓; Colonel Ward (potency or protection) ✓; Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Pao (offense); Rose Tico (potency) ✓; CX-2 (health); Captain Silvo (potency) ✓; Resistance Hero Finn (offense) ✓; Disguised Clone Trooper (protection) ✓; Omega (Fugitive) (protection)
-- **Offense** (6): Fennec Shand (offense); BT-1 (offense) ✓; Captain Ithano (offense); Tusken Raider (offense) ✓; Crosshair (Scarred) (offense); Skiff Guard (Lando Calrissian) (offense) ✓
+- **Health** (18): L3-37 (protection) ✓; Saw Gerrera (health); Jedi Consular (health or tenacity); Jedi Knight Guardian (protection or health) ✓; Shoretrooper (protection); Gamorrean Guard (protection or health) ✓; Great Mothers (health) ✓; Temple Guard (protection) ✓; Wrecker (protection) ✓; Wrecker (Mercenary) (protection) ✓; CC-1119 "Appo" (offense) ✓; Cal Kestis (health) ✓; Captain Enoch (health or protection) ✓; Cere Junda (protection) ✓; Darth Vader (Duel's End) (offense) ✓; Dedra Meero (health or offense) ✓; Morgan Elsbeth (protection) ✓; Quiggold (protection)
+- **Speed** (15): Zam Wesell (offense); Grogu & Anzellans (health) ✓; Colonel Ward (potency or protection) ✓; Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Pao (offense); Rose Tico (potency) ✓; Tusken Chieftain (protection); CX-2 (health); Captain Silvo (potency) ✓; Kleya Marki (offense) ✓; Resistance Hero Finn (offense) ✓; URoRRuR'R'R (protection) ✓; Disguised Clone Trooper (protection) ✓; Omega (Fugitive) (protection)
+- **Offense** (5): BT-1 (offense) ✓; Captain Ithano (offense); Tusken Raider (offense) ✓; Crosshair (Scarred) (offense); Skiff Guard (Lando Calrissian) (offense) ✓
 - **Defense** (3): Zeb Orrelios (New Republic Pilot) (protection) ✓; KX Security Droid (health); RC-1262 "Scorch" (protection) ✓
 - **Crit Damage** (2): Asajj Ventress (Dark Disciple) (offense); Resistance Trooper (potency or offense)
-- **Tenacity** (1): K-2SO (protection) ✓
 - **Potency** (1): Nightsister Spirit (offense) ✓
 
-### Triangle (43)
+### Triangle (38)
 
-- **Health** (26): Cara Dune (protection) ✓; L3-37 (protection) ✓; Paz Vizsla (protection or health) ✓; Rey (Scavenger) (critical damage); Jedi Consular (health or protection) ✓; Luminara Unduli (health) ✓; Paploo (protection); Plo Koon (health) ✓; Kit Fisto (critical damage) ✓; Jedi Knight Guardian (health or defense) ✓; Nightsister Initiate (critical damage) ✓; Shoretrooper (protection) ✓; Zeb Orrelios (New Republic Pilot) (protection) ✓; Gamorrean Guard (protection or health) ✓; Hondo Ohnaka (critical damage) ✓; Wrecker (Mercenary) (protection) ✓; Cal Kestis (health) ✓; Captain Enoch (health or protection) ✓; Cere Junda (protection) ✓; KX Security Droid (health) ✓; Tarfful (defense); URoRRuR'R'R (protection) ✓; Vel Sartha (protection) ✓; Krrsantan (protection or health) ✓; Omega (Fugitive) (protection) ✓; RC-1262 "Scorch" (protection) ✓
-- **Speed** (11): Kuiil (offense or health) ✓; Cassian Andor (critical damage); Zam Wesell (offense); Grogu & Anzellans (health) ✓; Colonel Ward (protection) ✓; Snowtrooper Commander (protection) ✓; Great Mothers (health) ✓; Pao (offense or critical damage); Rose Tico (critical damage) ✓; Disguised Clone Trooper (offense) ✓; Zorii Bliss (critical damage or offense)
-- **Offense** (3): Resistance Hero Poe (critical damage) ✓; Crosshair (Scarred) (critical damage); Darth Vader (Duel's End) (critical damage) ✓
-- **Crit Chance** (2): Young Han Solo (critical damage) ✓; Brutus (critical damage) ✓
+- **Health** (21): L3-37 (protection) ✓; Jedi Consular (health or protection) ✓; Paploo (protection); Kit Fisto (critical damage) ✓; Jedi Knight Guardian (health or defense) ✓; Nightsister Initiate (critical damage) ✓; Shoretrooper (protection) ✓; Zeb Orrelios (New Republic Pilot) (protection) ✓; Gamorrean Guard (protection or health) ✓; Hondo Ohnaka (critical damage) ✓; Wrecker (Mercenary) (protection) ✓; Cal Kestis (health) ✓; Captain Enoch (health or protection) ✓; Cere Junda (protection) ✓; KX Security Droid (health) ✓; Tarfful (defense); Vane (health) ✓; Vel Sartha (protection) ✓; Krrsantan (protection or health) ✓; Omega (Fugitive) (protection) ✓; RC-1262 "Scorch" (protection) ✓
+- **Speed** (12): Zam Wesell (offense); Grogu & Anzellans (health) ✓; Colonel Ward (protection) ✓; Snowtrooper Commander (protection) ✓; 50R-T (health); Great Mothers (health) ✓; Pao (offense or critical damage); Rose Tico (critical damage) ✓; Yoda & Chewie (defense or health); URoRRuR'R'R (protection) ✓; Disguised Clone Trooper (offense) ✓; Zorii Bliss (critical damage or offense)
+- **Offense** (4): Resistance Hero Poe (critical damage) ✓; Brutus (critical damage); Crosshair (Scarred) (critical damage); Darth Vader (Duel's End) (critical damage) ✓
 - **Tenacity** (1): IG-90 (protection) ✓
-
-### Diamond (31)
-
-- **Health** (12): L3-37 ✓; Master Qui-Gon; Jawa; Jedi Consular ✓; Zam Wesell ✓; Jedi Knight Guardian ✓; Shoretrooper ✓; Gamorrean Guard ✓; CX-2 ✓; Cal Kestis ✓; KX Security Droid ✓; RC-1262 "Scorch" ✓
-- **Speed** (9): Grogu & Anzellans ✓; Colonel Ward ✓; R5-D4 ✓; Rose Tico ✓; Captain Silvo ✓; Kleya Marki ✓; Resistance Hero Finn ✓; Disguised Clone Trooper ✓; Zorii Bliss
-- **Crit Chance** (5): Dengar ✓; Captain Carson Teva ✓; Hunter ✓; Marrok ✓; Batcher ✓
-- **Potency** (3): Cassian Andor ✓; Major Partagaz; Night Trooper
-- **Offense** (2): Fennec Shand; Padawan Obi-Wan ✓
 
 ### Circle (31)
 
-- **Health** (13): Chirrut Îmwe (health) ✓; Ima-Gun Di (protection) ✓; Jedi Consular (health) ✓; Nightsister Initiate (protection) ✓; Shoretrooper (protection) ✓; Shin Hati (protection); CX-2 (health) ✓; Cal Kestis (health) ✓; Cere Junda (protection) ✓; Kleya Marki (health) ✓; Morgan Elsbeth (protection) ✓; URoRRuR'R'R (protection) ✓; Vane (health) ✓
-- **Speed** (10): BB-8 (protection) ✓; Grogu & Anzellans (health) ✓; Colonel Ward (protection) ✓; Snowtrooper Commander (protection) ✓; 50R-T (health); General Syndulla (health) ✓; Pao (protection); Rose Tico (health or protection) ✓; Tusken Chieftain (health or protection); Disguised Clone Trooper (protection) ✓
+- **Speed** (13): Grogu & Anzellans (health) ✓; Colonel Ward (protection) ✓; Snowtrooper Commander (protection) ✓; 50R-T (health); General Syndulla (health) ✓; Pao (protection); Rose Tico (health or protection) ✓; Tusken Chieftain (health or protection); CX-2 (health); Captain Silvo (health) ✓; Kleya Marki (health) ✓; URoRRuR'R'R (protection) ✓; Disguised Clone Trooper (protection) ✓
+- **Health** (10): Chirrut Îmwe (health) ✓; Jedi Consular (health) ✓; Nightsister Initiate (protection) ✓; Shoretrooper (protection) ✓; Gamorrean Guard (protection or health) ✓; Shin Hati (protection); Cal Kestis (health) ✓; Cere Junda (protection) ✓; Morgan Elsbeth (protection) ✓; Vane (health) ✓
 - **Offense** (3): Brutus (health); Padawan Obi-Wan (health) ✓; Marrok (protection or health)
 - **Crit Chance** (2): Resistance Trooper (protection) ✓; Captain Carson Teva (health) ✓
 - **Defense** (2): Zeb Orrelios (New Republic Pilot) (protection) ✓; RC-1262 "Scorch" (protection) ✓
 - **Crit Damage** (1): Asajj Ventress (Dark Disciple) (protection or health)
 
-### Square (25)
+### Square (28)
 
-- **Health** (16): IG-11; Chirrut Îmwe ✓; Jedi Consular ✓; Luminara Unduli ✓; Grogu & Anzellans ✓; Colonel Ward ✓; Shoretrooper ✓; Zeb Orrelios (New Republic Pilot) ✓; 50R-T ✓; Gamorrean Guard ✓; Pao ✓; Rose Tico ✓; Wrecker ✓; Cal Kestis ✓; Omega (Fugitive) ✓; Zorii Bliss ✓
-- **Speed** (4): Qi'ra ✓; R5-D4 ✓; Kleya Marki ✓; URoRRuR'R'R ✓
+- **Health** (22): Chirrut Îmwe ✓; Jedi Consular ✓; Grogu & Anzellans ✓; Colonel Ward ✓; Shoretrooper ✓; Zeb Orrelios (New Republic Pilot) ✓; 50R-T ✓; Gamorrean Guard ✓; Pao ✓; Rose Tico ✓; Tusken Chieftain ✓; Wrecker ✓; CX-2 ✓; Cal Kestis ✓; Captain Silvo ✓; Cere Junda ✓; Kleya Marki ✓; URoRRuR'R'R ✓; Disguised Clone Trooper ✓; Krrsantan ✓; Omega (Fugitive) ✓; Zorii Bliss ✓
 - **Offense** (3): Captain Carson Teva ✓; Tusken Raider ✓; Padawan Obi-Wan ✓
-- **Crit Chance** (2): Jyn Erso; Marrok ✓
+- **Crit Chance** (2): Brutus ✓; Marrok ✓
+- **Speed** (1): R5-D4 ✓
+
+### Diamond (27)
+
+- **Health** (11): L3-37 ✓; Jawa; Jedi Consular ✓; Zam Wesell ✓; Jedi Knight Guardian ✓; Shoretrooper ✓; Gamorrean Guard ✓; CX-2 ✓; Cal Kestis ✓; KX Security Droid ✓; RC-1262 "Scorch" ✓
+- **Speed** (9): Grogu & Anzellans ✓; Colonel Ward ✓; R5-D4 ✓; Rose Tico ✓; Captain Silvo ✓; Kleya Marki ✓; Resistance Hero Finn ✓; Disguised Clone Trooper ✓; Zorii Bliss
+- **Crit Chance** (3): Captain Carson Teva ✓; Hunter ✓; Batcher ✓
+- **Potency** (2): Major Partagaz; Night Trooper
+- **Offense** (2): Padawan Obi-Wan ✓; Marrok
 
 ## Holding characters wearing the wrong sets
 
