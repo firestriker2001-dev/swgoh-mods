@@ -42,15 +42,20 @@ def post(path, body, wait=0):
             time.sleep(5)
 
 
-def read_wants(data, roster):
-    """Return {character id: {"sets": {set number: how many}, "stats": {slot number: [main stats]}}} from main_stats.json."""
+def read_wants(data, roster, also_fine_sets=None):
+    """Return {character id: {"sets": {set number: how many}, "stats": {slot number: [main stats]}}} from main_stats.json.
+
+    also_fine_sets in settings.json can list another setup you chose for a character, such as
+    "Finn": ["Potency", "Potency", "Potency"]. That setup then replaces the most popular one.
+    """
+    chosen = {name.lower(): sets for name, sets in (also_fine_sets or {}).items()}
     ids = {c["name"].lower(): c["id"] for c in roster}
     set_numbers = {name: number for number, name in SETS.items()}
     wants = {}
     for name, info in data.get("characters", {}).items():
         if name.lower() in ids and info.get("Sets"):
             sets = Counter()
-            for label in info["Sets"]:
+            for label in chosen.get(name.lower(), info["Sets"]):
                 sets[set_numbers[label]] += SET_SIZE[set_numbers[label]]
             wants[ids[name.lower()]] = {"sets": dict(sets), "stats": {n: info[SLOTS[n]] for n in SLOTS if SLOTS[n] in info}}
     return wants
@@ -296,7 +301,7 @@ def find_gaps(roster, wants):
 
 
 def count_off_set(roster, wants):
-    """Characters with six mods whose finished sets don't match what top players use."""
+    """Characters with six mods whose finished sets don't match what top players use or your own picks."""
     off = []
     for c in sorted(roster, key=lambda c: (-c["relic"], -c["gear"], c["name"])):
         if c["id"] in wants and len(c["mods"]) == 6:
@@ -414,7 +419,7 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
         lines += ["**The Kyber set list (main_stats.json) is missing or out of date,** so the next section is empty.", ""]
     lines += ["## Empty slots, by set to look for", "",
               f"{total} empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber "
-              "players, strongest characters first. ✓ means it completes a set bonus.", ""]
+              "players, or from your own picks in also_fine_sets, strongest characters first. ✓ means it completes a set bonus.", ""]
     for slot in sorted(gaps, key=lambda n: -sum(map(len, gaps[n].values()))):
         lines += [f"### {SLOTS[slot]} ({sum(map(len, gaps[slot].values()))})", ""]
         for label, names in sorted(gaps[slot].items(), key=lambda g: (g[0] == "Any set", -len(g[1]))):
@@ -423,7 +428,7 @@ def build_report(player, roster, squads, missing, locked, slow, settings, previo
     holding = [c for c in roster if c["id"] not in priority]
     off = count_off_set(holding, wants)
     lines += ["## Holding characters wearing the wrong sets", "",
-              f"{len(off)} characters have six mods, but two or fewer match the sets top players use. Worth fixing only when you use them.", ""]
+              f"{len(off)} characters have six mods, but two or fewer match the sets top players use or the ones you picked in settings.json. Worth fixing only when you use them.", ""]
     lines += [f"- {name}: wants {want}" for name, want in off[:15]] + [""]
     if settings["never_touch"]:
         lines += ["**Protected, so never used in a move:** " + "; ".join(settings["never_touch"]), ""]
@@ -455,7 +460,10 @@ def main():
     player = post("player", {"payload": {"allyCode": ally_code}, "enums": False}, wait=30)
     roster = read_roster(player, get_unit_info(meta))
     stats_data = load("main_stats.json", {})
-    wants = read_wants(stats_data, roster)
+    try:
+        wants = read_wants(stats_data, roster, settings.get("also_fine_sets"))
+    except KeyError as error:
+        sys.exit(f"also_fine_sets in settings.json has a set name I don't know: {error}. Use: {', '.join(SETS.values())}")
     if not any(c["mods"] for c in roster):
         sys.exit("No equipped mods came back, so the old report was left alone.")
 
