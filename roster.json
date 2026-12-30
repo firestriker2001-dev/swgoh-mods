@@ -480,7 +480,30 @@
   "gear": 5,
   "relic": 0,
   "level": 55,
-  "mods": [],
+  "mods": [
+   {
+    "id": "D1xh_lp-ScGO1KByZsdgtw",
+    "set": 7,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 4,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "MpM-hOODRRy25KLtr3txqQ",
+    "set": 7,
+    "dots": 5,
+    "slot": 6,
+    "level": 15,
+    "tier": 2,
+    "primary": 49,
+    "speed": 10,
+    "total_speed": 10
+   }
+  ],
   "wants": {
    "sets": {
     "4": 4,
@@ -699,7 +722,30 @@
   "gear": 7,
   "relic": 0,
   "level": 55,
-  "mods": [],
+  "mods": [
+   {
+    "id": "kWM6_fbMSMuF-fNvrorfkw",
+    "set": 5,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "mjdZ6w_zSqywhDNQulzh8g",
+    "set": 5,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 8,
+    "total_speed": 8
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -1676,15 +1722,15 @@
   "level": 85,
   "mods": [
    {
-    "id": "NhXSDNgsR9GCyvpRuZWOVA",
+    "id": "0j9yRgLQTlCl7-tX-j8I5w",
     "set": 3,
-    "dots": 5,
+    "dots": 6,
     "slot": 1,
     "level": 15,
-    "tier": 5,
+    "tier": 1,
     "primary": 48,
-    "speed": 9,
-    "total_speed": 9
+    "speed": 13,
+    "total_speed": 13
    },
    {
     "id": "Xmq0Bc2gTKCjvW_8ED5zIw",
@@ -2150,6 +2196,17 @@
   "level": 85,
   "mods": [
    {
+    "id": "gx4s4sSSSGGn3D5wp1dlAg",
+    "set": 6,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 2,
+    "primary": 48,
+    "speed": 4,
+    "total_speed": 4
+   },
+   {
     "id": "Cayrq1kcSF2vLdUyvUpj_A",
     "set": 5,
     "dots": 5,
@@ -2159,6 +2216,17 @@
     "primary": 49,
     "speed": 5,
     "total_speed": 5
+   },
+   {
+    "id": "ACqe1xHFTfuXbd_jfJx7cA",
+    "set": 6,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 3,
+    "primary": 55,
+    "speed": 4,
+    "total_speed": 4
    },
    {
     "id": "xYw2ZOcEQvuAIgNqbFgBvg",
@@ -3057,7 +3125,63 @@
   "gear": 6,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "hqU_Uu5IQACTMU1bYJUXpA",
+    "set": 5,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 2,
+    "primary": 48,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "PmHuvyH0RVKP2k_dps7Yng",
+    "set": 2,
+    "dots": 5,
+    "slot": 2,
+    "level": 15,
+    "tier": 4,
+    "primary": 56,
+    "speed": 7,
+    "total_speed": 7
+   },
+   {
+    "id": "Dbc3C-CzQBWEtNyIRPs-RQ",
+    "set": 5,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 2,
+    "primary": 49,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "ITe3S_FsT9y2upg5SXLbqg",
+    "set": 2,
+    "dots": 5,
+    "slot": 4,
+    "level": 15,
+    "tier": 1,
+    "primary": 53,
+    "speed": 5,
+    "total_speed": 5
+   },
+   {
+    "id": "DbWkzKhBRRKmYfi4SCDYAA",
+    "set": 2,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 2,
+    "primary": 56,
+    "speed": 5,
+    "total_speed": 5
+   }
+  ],
   "wants": {
    "sets": {
     "2": 4,
@@ -4032,7 +4156,30 @@
   "gear": 1,
   "relic": 0,
   "level": 55,
-  "mods": [],
+  "mods": [
+   {
+    "id": "EeszqKt7Qp-igJWMUXkamQ",
+    "set": 7,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "f6MQKzWzSiuas4kBZA-CYQ",
+    "set": 7,
+    "dots": 5,
+    "slot": 4,
+    "level": 15,
+    "tier": 4,
+    "primary": 53,
+    "speed": 9,
+    "total_speed": 9
+   }
+  ],
   "wants": {
    "sets": {
     "2": 4,
@@ -7014,7 +7161,30 @@
   "gear": 8,
   "relic": 0,
   "level": 50,
-  "mods": [],
+  "mods": [
+   {
+    "id": "NhXSDNgsR9GCyvpRuZWOVA",
+    "set": 3,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 5,
+    "primary": 48,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "9ClEfrcDRS2LWSzn7DHCoA",
+    "set": 3,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 3,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -8327,7 +8497,30 @@
   "gear": 5,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "ID0pDiXeTZuz3ZOi1pPUbA",
+    "set": 3,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 11,
+    "total_speed": 11
+   },
+   {
+    "id": "xzRcQ70hTg2eIs5NUPP6Rw",
+    "set": 3,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 4,
+    "primary": 56,
+    "speed": 10,
+    "total_speed": 10
+   }
+  ],
   "wants": {
    "sets": {
     "1": 4,
@@ -8956,6 +9149,28 @@
   "relic": 0,
   "level": 85,
   "mods": [
+   {
+    "id": "vvmBcZx2Ta-OgFKVt4xciQ",
+    "set": 3,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 4,
+    "primary": 48,
+    "speed": 13,
+    "total_speed": 13
+   },
+   {
+    "id": "huOsB4KrSjKVx3DjEqNkTQ",
+    "set": 3,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 3,
+    "primary": 49,
+    "speed": 10,
+    "total_speed": 10
+   },
    {
     "id": "R7MBsP6pSqKdawClBWZjUw",
     "set": 4,
@@ -10995,7 +11210,63 @@
   "gear": 4,
   "relic": 0,
   "level": 50,
-  "mods": [],
+  "mods": [
+   {
+    "id": "qogSfwVhTIapu9buCoDxZg",
+    "set": 6,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 2,
+    "primary": 48,
+    "speed": 4,
+    "total_speed": 4
+   },
+   {
+    "id": "tnL88-FlSSGpoGY_dVZ5fQ",
+    "set": 6,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 3,
+    "primary": 49,
+    "speed": 5,
+    "total_speed": 5
+   },
+   {
+    "id": "EcvMlVhtRPim950VNT3WyA",
+    "set": 6,
+    "dots": 5,
+    "slot": 4,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 5,
+    "total_speed": 5
+   },
+   {
+    "id": "VYrnAANSSIuqYRd9pzUqHQ",
+    "set": 5,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 3,
+    "primary": 55,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "rxngcq0qS4qiWnwiWU2HFA",
+    "set": 6,
+    "dots": 5,
+    "slot": 6,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 5,
+    "total_speed": 5
+   }
+  ],
   "wants": {
    "sets": {
     "5": 2,
@@ -11787,6 +12058,17 @@
   "relic": 0,
   "level": 85,
   "mods": [
+   {
+    "id": "RweNvGkAR7WgJS0XeZXl5A",
+    "set": 5,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 5,
+    "primary": 48,
+    "speed": 9,
+    "total_speed": 9
+   },
    {
     "id": "FQLY66tzTOaJnBPWU-eVYQ",
     "set": 4,
@@ -13853,6 +14135,17 @@
   "level": 85,
   "mods": [
    {
+    "id": "PULBqjcsTqKzdsBqla3Bkg",
+    "set": 7,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 5,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
     "id": "IrFXbVE-QcKrcpacpfHebg",
     "set": 7,
     "dots": 5,
@@ -15268,7 +15561,30 @@
   "gear": 7,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "0GqtMz2yTZq9bJm3J8yH4Q",
+    "set": 7,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "1VsBzcl9TJehLw0ihkxIww",
+    "set": 7,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 5,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -18370,12 +18686,23 @@
   "level": 85,
   "mods": [
    {
-    "id": "mf7Vb0sSTgiBC_7LuA-Teg",
-    "set": 7,
+    "id": "lksaURlhQGCyQmN3k165vA",
+    "set": 8,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 11,
+    "total_speed": 11
+   },
+   {
+    "id": "97yp6t6HRneqGH1Tb_Fb5Q",
+    "set": 8,
     "dots": 5,
     "slot": 3,
     "level": 15,
-    "tier": 5,
+    "tier": 4,
     "primary": 49,
     "speed": 10,
     "total_speed": 10
@@ -19177,7 +19504,63 @@
   "gear": 8,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "lisx2nf5SJG7128lbwWKJg",
+    "set": 5,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "ZnwW6GUFQRGBCtgiUnN5Aw",
+    "set": 5,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "EP53sNGURE-PtdfttXJMvA",
+    "set": 5,
+    "dots": 5,
+    "slot": 4,
+    "level": 15,
+    "tier": 5,
+    "primary": 53,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "SRg8Ue5iQVua5PiDywfNzA",
+    "set": 5,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 4,
+    "primary": 55,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "Pz7K3YN6SMaBDS_xUlP83g",
+    "set": 5,
+    "dots": 5,
+    "slot": 6,
+    "level": 15,
+    "tier": 5,
+    "primary": 18,
+    "speed": 5,
+    "total_speed": 5
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -19683,7 +20066,41 @@
   "gear": 6,
   "relic": 0,
   "level": 50,
-  "mods": [],
+  "mods": [
+   {
+    "id": "HWyuXGsRSVuaDy-G_Z5UeA",
+    "set": 3,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "bn_52V84T727OPP_I74OuA",
+    "set": 3,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 5,
+    "total_speed": 5
+   },
+   {
+    "id": "GMzdyZ2mR5C2TIP7TY2ixg",
+    "set": 3,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 5,
+    "primary": 56,
+    "speed": 8,
+    "total_speed": 8
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -19712,7 +20129,41 @@
   "gear": 8,
   "relic": 0,
   "level": 55,
-  "mods": [],
+  "mods": [
+   {
+    "id": "I9r4jNpjTPqR6Yj9YLAd2w",
+    "set": 3,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 2,
+    "primary": 48,
+    "speed": 10,
+    "total_speed": 10
+   },
+   {
+    "id": "0qZ39pjyTWecP6aeYJ_AMw",
+    "set": 3,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 8,
+    "total_speed": 8
+   },
+   {
+    "id": "alUAzDZeTT6UcpaQcOlT7A",
+    "set": 3,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 2,
+    "primary": 56,
+    "speed": 10,
+    "total_speed": 10
+   }
+  ],
   "wants": {
    "sets": {
     "3": 6
@@ -21557,17 +22008,6 @@
     "total_speed": 9
    },
    {
-    "id": "bn_52V84T727OPP_I74OuA",
-    "set": 3,
-    "dots": 5,
-    "slot": 3,
-    "level": 15,
-    "tier": 5,
-    "primary": 49,
-    "speed": 5,
-    "total_speed": 5
-   },
-   {
     "id": "K3XXsgNpRs6RYf_ovh-NgA",
     "set": 3,
     "dots": 5,
@@ -22085,7 +22525,30 @@
   "gear": 8,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "mf7Vb0sSTgiBC_7LuA-Teg",
+    "set": 7,
+    "dots": 5,
+    "slot": 3,
+    "level": 15,
+    "tier": 5,
+    "primary": 49,
+    "speed": 10,
+    "total_speed": 10
+   },
+   {
+    "id": "fuCLlylzRV21IMA6IShSWg",
+    "set": 7,
+    "dots": 5,
+    "slot": 5,
+    "level": 15,
+    "tier": 5,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
@@ -24504,7 +24967,30 @@
   "gear": 7,
   "relic": 0,
   "level": 85,
-  "mods": [],
+  "mods": [
+   {
+    "id": "Wc6XHZSbQYOYzN0XCOuEJw",
+    "set": 7,
+    "dots": 5,
+    "slot": 1,
+    "level": 15,
+    "tier": 3,
+    "primary": 48,
+    "speed": 9,
+    "total_speed": 9
+   },
+   {
+    "id": "s5ENW25dShy1xR4bqcqGiw",
+    "set": 7,
+    "dots": 5,
+    "slot": 4,
+    "level": 15,
+    "tier": 5,
+    "primary": 55,
+    "speed": 8,
+    "total_speed": 8
+   }
+  ],
   "wants": {
    "sets": {
     "1": 2,
