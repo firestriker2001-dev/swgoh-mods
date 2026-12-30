@@ -17,7 +17,6 @@ Updated December 30, 2026. Equipped mods only: the game doesn't share your loose
 
 | Speed gained | Move this mod | From | To | Squad | Old mod to hand back |
 |---|---|---|---|---|---|
-| +12 | 6-dot D Crit Damage Circle (+19 speed) | Death Trooper | Han Solo | Commander Luke | 5-dot A Crit Damage Circle (+7 speed) |
 | +7 | 5-dot A Crit Damage Diamond (+15 speed) | Princess Leia | Eighth Brother | Inquisition | 5-dot A Crit Damage Diamond (+8 speed) |
 | +6 | 5-dot A Potency Square (+15 speed) | Count Dooku | B2 Super Battle Droid | Grievous | 5-dot A Potency Square (+9 speed) |
 | +6 | 5-dot A Crit Chance Circle (+15 speed) | Crosshair (Scarred) | First Order TIE Pilot | Phasma | 5-dot A Crit Chance Circle (+9 speed) |
@@ -71,9 +70,9 @@ Nothing this week.
 | Gungan Phalanx | Gungans | Triangle | Health | Protection | 5-dot A Health Triangle (+8 speed) from Temple Guard |
 | Gungan Phalanx | Gungans | Circle | Health | Protection | 5-dot A Health Circle (+11 speed) from Vel Sartha |
 | Seventh Sister | Inquisition | Triangle | Defense | Protection | 5-dot A Speed Triangle (+9 speed) from Hunter (Mercenary) |
-| Eighth Brother | Inquisition | Triangle | Defense | Critical Damage | 5-dot C Crit Chance Triangle (+5 speed) from Snowtrooper |
 | Second Sister | Inquisition | Triangle | Offense | Critical Damage | 5-dot E Offense Triangle (+5 speed) from The Ronin |
 | Ezra Bridger | Phoenix | Circle | Health | Protection | 5-dot A Offense Circle (+9 speed) from Depa Billaba |
+| Sabine Wren | Phoenix | Triangle | Protection | Critical Damage | 5-dot C Crit Damage Triangle (+6 speed) from Lando Calrissian |
 
 ...and 74 more, shown as you fix these.
 
@@ -108,11 +107,11 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | 501st | 101 | ARC Trooper (+71) |
 | Sith | 70 | Savage Opress (+56) |
 | Starkiller | 105 | Starkiller (+84) |
-| Commander Luke | 110 | Han Solo (+75) |
+| Commander Luke | 113 | Han Solo (+87) |
 | Imp Troopers | 73 | Dark Trooper (+49) |
 | Dark Mandos | 89 | Canderous Ordo (+74) |
 | Gungans | 80 | Gungan Phalanx (+68) |
-| Inquisition | 72 | Eighth Brother (+63) |
+| Inquisition | 73 | Second Sister (+64) |
 | Phoenix | 81 | Sabine Wren (+71) |
 | Geo | 91 | Sun Fac (+77) |
 | Bounty Hunters | 90 | Boushh (Leia Organa) (+66) |
@@ -121,7 +120,7 @@ Speed added by mods. Characters marked slow on purpose aren't listed as the slow
 | Phasma | 89 | Kylo Ren (+73) |
 | Jedi | 113 | Jedi Knight Anakin (+99) |
 | Empire | 98 | Royal Guard (+72) |
-| Wampa solo | 71 | Wampa (+71) |
+| Wampa solo | 89 | Wampa (+89) |
 
 ## Mods with no speed
 
@@ -134,7 +133,12 @@ Replace these when you can. Some tanks and special builds are fine without speed
 
 ## Empty slots, by set to look for
 
-63 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, or from your own picks in also_fine_sets, strongest characters first. ✓ means it completes a set bonus.
+68 empty slots on characters at level 85, squads included. Sets and main stats come from top Kyber players, or from your own picks in also_fine_sets, strongest characters first. ✓ means it completes a set bonus.
+
+### Cross (16)
+
+- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection) ✓; Captain Silvo (potency) ✓; Disguised Clone Trooper (protection) ✓; Morgan Elsbeth (protection) ✓; Resistance Hero Finn (offense) ✓; URoRRuR'R'R (protection) ✓; Zorii Bliss (protection or offense) ✓; Omega (Fugitive) (protection) ✓
+- **Health** (2): Barriss Offee (health) ✓; RC-1262 "Scorch" (protection) ✓
 
 ### Arrow (16)
 
@@ -143,29 +147,26 @@ Replace these when you can. Some tanks and special builds are fine without speed
 - **Offense** (1): 50R-T (speed) ✓
 - **Crit Chance** (1): Rose Tico (speed) ✓
 
-### Cross (15)
+### Diamond (11)
 
-- **Speed** (14): Saw Gerrera (health); Snowtrooper Commander (protection) ✓; General Syndulla (potency) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; CX-2 (health); Captain Enoch (health or protection) ✓; Captain Silvo (potency) ✓; Disguised Clone Trooper (protection) ✓; Morgan Elsbeth (protection) ✓; Resistance Hero Finn (offense) ✓; URoRRuR'R'R (protection) ✓; Zorii Bliss (protection or offense) ✓; Omega (Fugitive) (protection) ✓
-- **Health** (1): RC-1262 "Scorch" (protection) ✓
+- **Speed** (8): Snowtrooper Commander ✓; Great Mothers ✓; Yoda & Chewie ✓; CX-2; Disguised Clone Trooper ✓; Resistance Hero Finn ✓; URoRRuR'R'R ✓; Zorii Bliss ✓
+- **Health** (3): Saw Gerrera ✓; Vandor Chewbacca ✓; RC-1262 "Scorch" ✓
 
 ### Triangle (11)
 
 - **Speed** (10): Snowtrooper Commander (protection) ✓; General Syndulla (health) ✓; Great Mothers (health) ✓; Yoda & Chewie (defense or health) ✓; Captain Enoch (health or protection) ✓; Captain Silvo (health) ✓; Disguised Clone Trooper (offense) ✓; Morgan Elsbeth (protection) ✓; Zorii Bliss (critical damage or offense) ✓; Omega (Fugitive) (protection) ✓
 - **Health** (1): RC-1262 "Scorch" (protection) ✓
 
-### Diamond (10)
+### Square (8)
 
-- **Speed** (8): Snowtrooper Commander ✓; Great Mothers ✓; Yoda & Chewie ✓; CX-2; Disguised Clone Trooper ✓; Resistance Hero Finn ✓; URoRRuR'R'R ✓; Zorii Bliss ✓
-- **Health** (2): Saw Gerrera ✓; RC-1262 "Scorch" ✓
-
-### Square (7)
-
-- **Health** (5): Saw Gerrera ✓; Snowtrooper Commander ✓; Great Mothers ✓; CX-2 ✓; Disguised Clone Trooper ✓
+- **Health** (6): Garazeb "Zeb" Orrelios ✓; Saw Gerrera ✓; Snowtrooper Commander ✓; Great Mothers ✓; CX-2 ✓; Disguised Clone Trooper ✓
 - **Speed** (2): General Syndulla ✓; Captain Silvo ✓
 
-### Circle (4)
+### Circle (6)
 
 - **Speed** (4): Snowtrooper Commander (protection) ✓; CX-2 (health); Disguised Clone Trooper (protection) ✓; URoRRuR'R'R (protection) ✓
+- **Crit Damage** (1): Death Trooper (protection) ✓
+- **Health** (1): Plo Koon (health) ✓
 
 ## Holding characters wearing the wrong sets
 

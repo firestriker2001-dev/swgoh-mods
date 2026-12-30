@@ -293,17 +293,6 @@
   "level": 85,
   "mods": [
    {
-    "id": "aQumaiKUT9G9MXDjK__Glw",
-    "set": 1,
-    "dots": 5,
-    "slot": 1,
-    "level": 15,
-    "tier": 5,
-    "primary": 48,
-    "speed": 12,
-    "total_speed": 12
-   },
-   {
     "id": "Sl3e6ilkQWW4itFMUs8S_w",
     "set": 1,
     "dots": 5,
@@ -441,17 +430,6 @@
     "primary": 56,
     "speed": 9,
     "total_speed": 9
-   },
-   {
-    "id": "xOpbdBg-QkSaxucCNRi3Qw",
-    "set": 1,
-    "dots": 5,
-    "slot": 6,
-    "level": 15,
-    "tier": 5,
-    "primary": 18,
-    "speed": 14,
-    "total_speed": 14
    }
   ],
   "wants": {
@@ -2368,15 +2346,15 @@
     "total_speed": 4
    },
    {
-    "id": "VyW9KezMQ_-pZOkRHWn1Eg",
+    "id": "XavyG5i6SMqX43cm1BnXzg",
     "set": 5,
     "dots": 5,
     "slot": 5,
     "level": 15,
-    "tier": 2,
-    "primary": 55,
-    "speed": 4,
-    "total_speed": 4
+    "tier": 3,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
    },
    {
     "id": "TgxPHmA-R2m9P9RQmKAmZg",
@@ -3226,15 +3204,15 @@
     "total_speed": 5
    },
    {
-    "id": "DbWkzKhBRRKmYfi4SCDYAA",
+    "id": "PVP4W4vFR6ezT-gdVA_ICA",
     "set": 2,
     "dots": 5,
     "slot": 5,
     "level": 15,
     "tier": 2,
-    "primary": 56,
-    "speed": 5,
-    "total_speed": 5
+    "primary": 55,
+    "speed": 10,
+    "total_speed": 10
    },
    {
     "id": "kTxZsENLQeerGr9rjLEHcw",
@@ -4817,15 +4795,15 @@
     "total_speed": 8
    },
    {
-    "id": "A1ase5iNRQ2Rvbj6y61xEQ",
+    "id": "zzu-JKQ7ThSkmsguPUmhIg",
     "set": 5,
     "dots": 5,
     "slot": 4,
     "level": 15,
     "tier": 2,
-    "primary": 49,
-    "speed": 4,
-    "total_speed": 4
+    "primary": 56,
+    "speed": 8,
+    "total_speed": 8
    },
    {
     "id": "U1i7EhGgRxm2pxzm8a6PSw",
@@ -10503,17 +10481,6 @@
     "total_speed": 5
    },
    {
-    "id": "xwpYqzd0REaYKafjZ-o3VQ",
-    "set": 1,
-    "dots": 5,
-    "slot": 5,
-    "level": 15,
-    "tier": 3,
-    "primary": 55,
-    "speed": 10,
-    "total_speed": 10
-   },
-   {
     "id": "lG8K0dUqTxeam1GgSTS7Eg",
     "set": 1,
     "dots": 5,
@@ -13487,17 +13454,6 @@
     "total_speed": 30
    },
    {
-    "id": "G20cx3GjTNauGTQx2XTbdw",
-    "set": 1,
-    "dots": 5,
-    "slot": 3,
-    "level": 15,
-    "tier": 4,
-    "primary": 49,
-    "speed": 13,
-    "total_speed": 13
-   },
-   {
     "id": "dNsudJHdT8CfsK4mDRAY4w",
     "set": 1,
     "dots": 5,
@@ -13700,15 +13656,15 @@
     "total_speed": 5
    },
    {
-    "id": "Qn7dXNdQQC-Sn0JFE4yaEw",
+    "id": "ffQqHSJqSIWh9LMhRMGDsA",
     "set": 6,
-    "dots": 5,
+    "dots": 6,
     "slot": 5,
     "level": 15,
-    "tier": 5,
+    "tier": 2,
     "primary": 56,
-    "speed": 7,
-    "total_speed": 7
+    "speed": 19,
+    "total_speed": 19
    },
    {
     "id": "e7huyRAxSCydPrTGZuMXCg",
@@ -14860,15 +14816,15 @@
   "level": 85,
   "mods": [
    {
-    "id": "PsdPkY8GSfuXGQ030fSg0g",
+    "id": "aQumaiKUT9G9MXDjK__Glw",
     "set": 1,
     "dots": 5,
     "slot": 1,
     "level": 15,
-    "tier": 3,
+    "tier": 5,
     "primary": 48,
-    "speed": 8,
-    "total_speed": 8
+    "speed": 12,
+    "total_speed": 12
    },
    {
     "id": "0XO8u6yjScyYZHTWIKB7YA",
@@ -14882,15 +14838,15 @@
     "total_speed": 30
    },
    {
-    "id": "iQ5kG9tsQ6Cc0z7QmWEFbw",
+    "id": "G20cx3GjTNauGTQx2XTbdw",
     "set": 1,
     "dots": 5,
     "slot": 3,
     "level": 15,
     "tier": 4,
     "primary": 49,
-    "speed": 8,
-    "total_speed": 8
+    "speed": 13,
+    "total_speed": 13
    },
    {
     "id": "9ZMWYpN3TGOsab2hMIrHig",
@@ -14904,26 +14860,26 @@
     "total_speed": 10
    },
    {
-    "id": "UDZv1_hCRbC1_7q9TmCrhw",
+    "id": "xwpYqzd0REaYKafjZ-o3VQ",
     "set": 1,
     "dots": 5,
     "slot": 5,
     "level": 15,
-    "tier": 1,
+    "tier": 3,
     "primary": 55,
-    "speed": 5,
-    "total_speed": 5
+    "speed": 10,
+    "total_speed": 10
    },
    {
-    "id": "ytD-Vso7Qk2RDQdA4Hg3mA",
+    "id": "xOpbdBg-QkSaxucCNRi3Qw",
     "set": 1,
     "dots": 5,
     "slot": 6,
     "level": 15,
-    "tier": 2,
+    "tier": 5,
     "primary": 18,
-    "speed": 10,
-    "total_speed": 10
+    "speed": 14,
+    "total_speed": 14
    }
   ],
   "wants": {
@@ -14955,15 +14911,15 @@
   "level": 85,
   "mods": [
    {
-    "id": "AkXuQ0oaS72ZtplnBNrDZA",
+    "id": "hlJ1HMcHTqupG07wREfeeA",
     "set": 5,
     "dots": 5,
     "slot": 1,
     "level": 15,
     "tier": 2,
     "primary": 48,
-    "speed": 4,
-    "total_speed": 4
+    "speed": 8,
+    "total_speed": 8
    },
    {
     "id": "XNFSh7uJSZW0YTCTjfWqDg",
@@ -16223,15 +16179,15 @@
     "total_speed": 11
    },
    {
-    "id": "52VBsDoITdqHPzLtVK8Pbw",
+    "id": "shnr18WZRXmtReSVQOWhRg",
     "set": 8,
     "dots": 5,
     "slot": 4,
     "level": 15,
-    "tier": 2,
-    "primary": 55,
-    "speed": 3,
-    "total_speed": 3
+    "tier": 5,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
    },
    {
     "id": "RL-UiyGVRFiZL_Z9LcaFwQ",
@@ -21722,15 +21678,15 @@
     "total_speed": 4
    },
    {
-    "id": "JfImGxlNTbSLBov21gzA9A",
+    "id": "uSuomyxCSsGAYMr8kWTv8A",
     "set": 7,
     "dots": 5,
     "slot": 4,
     "level": 15,
-    "tier": 3,
+    "tier": 5,
     "primary": 53,
-    "speed": 3,
-    "total_speed": 3
+    "speed": 8,
+    "total_speed": 8
    },
    {
     "id": "ZgvzPaFqQhuYXGo378hdLg",
@@ -22558,15 +22514,15 @@
     "total_speed": 9
    },
    {
-    "id": "j20LnkRHQhKGHfDKDYwdDQ",
+    "id": "SlnI5jNRSlyI3jZ4swectQ",
     "set": 5,
     "dots": 5,
     "slot": 6,
     "level": 15,
-    "tier": 3,
-    "primary": 17,
-    "speed": 3,
-    "total_speed": 3
+    "tier": 2,
+    "primary": 56,
+    "speed": 9,
+    "total_speed": 9
    }
   ],
   "wants": {
@@ -23741,17 +23697,6 @@
     "primary": 16,
     "speed": 5,
     "total_speed": 5
-   },
-   {
-    "id": "ffQqHSJqSIWh9LMhRMGDsA",
-    "set": 6,
-    "dots": 6,
-    "slot": 5,
-    "level": 15,
-    "tier": 2,
-    "primary": 56,
-    "speed": 19,
-    "total_speed": 19
    },
    {
     "id": "qNAkuu1ZQ_yBOFeXG-Zdlg",
