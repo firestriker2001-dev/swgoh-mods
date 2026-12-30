@@ -1,0 +1,40 @@
+name: GAC scout
+
+on:
+  workflow_dispatch:
+    inputs:
+      opponent:
+        description: "Opponent's ally code (leave empty to update only you)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: mod-check        # waits its turn if the mod check is running
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Start Comlink (read-only game data, no game login)
+        run: >
+          docker run -d --name comlink -p 3000:3000
+          -e APP_NAME=personal-mod-check
+          ghcr.io/swgoh-utils/swgoh-comlink:latest
+
+      - name: Scout
+        env:
+          OPPONENT: ${{ inputs.opponent }}
+        run: python3 gac_scout.py
+
+      - name: Save gac.json
+        run: |
+          git config user.name "gac-scout"
+          git config user.email "gac-scout@users.noreply.github.com"
+          git add gac.json
+          git diff --cached --quiet || git commit -m "GAC scout"
+          git push
